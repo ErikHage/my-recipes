@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Lemon Zest",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Kirshwasser or Brandy",

@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Olive Oil",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Salt",

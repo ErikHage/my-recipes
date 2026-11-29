@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Pepper",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Garlic Powder",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 4
       },
       "name": "Olive Oil",

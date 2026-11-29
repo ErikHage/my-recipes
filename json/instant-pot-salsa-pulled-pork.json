@@ -65,7 +65,7 @@
     {
       "name": "Ground Cumin",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": ""
@@ -73,7 +73,7 @@
     {
       "name": "Paprika",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "2"
       },
       "notes": "smoked if you have it"
@@ -81,7 +81,7 @@
     {
       "name": "Cayenne Pepper",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": "double it for more spice"
@@ -89,7 +89,7 @@
     {
       "name": "Garlic Powder",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "2"
       },
       "notes": ""
@@ -97,7 +97,7 @@
     {
       "name": "Onion Powder",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "2"
       },
       "notes": ""
@@ -105,7 +105,7 @@
     {
       "name": "Kosher Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "2"
       },
       "notes": ""
@@ -113,7 +113,7 @@
     {
       "name": "Black Pepper",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""

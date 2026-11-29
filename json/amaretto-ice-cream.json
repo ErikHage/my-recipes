@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1.5
       },
       "name": "Whole Milk",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1.125
       },
       "name": "Granulated Sugar",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "Heavy Cream",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1.5
       },
       "name": "Pure Vanilla Extract",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 4
       },
       "name": "Amaretto Liqueur",

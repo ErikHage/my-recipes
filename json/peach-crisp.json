@@ -49,7 +49,7 @@
     {
       "name": "Cinnamon",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1.5"
       },
       "notes": ""
@@ -57,7 +57,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""

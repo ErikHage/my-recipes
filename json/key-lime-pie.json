@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 5
       },
       "name": "Butter",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 2
       },
       "name": "Lime Zest",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.25
       },
       "name": "Cream of Tartar",

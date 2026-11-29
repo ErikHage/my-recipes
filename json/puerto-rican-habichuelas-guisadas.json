@@ -73,7 +73,7 @@
     {
       "name": "Olive Oil",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": ""
@@ -81,7 +81,7 @@
     {
       "name": "Sazón with Achiote",
       "quantity": {
-        "kind": "packet",
+        "kind": "packets",
         "value": "1"
       },
       "notes": "goya brand is what I used"
@@ -89,7 +89,7 @@
     {
       "name": "Dried Oregano",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""
@@ -97,7 +97,7 @@
     {
       "name": "Ground Cumin",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.25"
       },
       "notes": ""

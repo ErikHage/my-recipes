@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1.5
       },
       "name": "Vanilla Extract",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Cinnamon",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 2
       },
       "name": "Baking Powder",
@@ -96,7 +96,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -120,7 +120,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 6
       },
       "name": "Butter",

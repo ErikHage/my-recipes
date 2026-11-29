@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 3
       },
       "name": "Cornstarch",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Grand Mariner",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1.5
       },
       "name": "Orange Zest",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1.5
       },
       "name": "Unsalted Butter",

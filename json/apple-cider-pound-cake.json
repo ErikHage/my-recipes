@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Butter",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.5
       },
       "name": "Shortening",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "Sugar",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "Flour",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Baking Powder",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.75
       },
       "name": "Cinnamon",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Allspice",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Nutmeg",
@@ -96,7 +96,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Apple Cider",
@@ -104,7 +104,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Vanilla Extract",
@@ -112,7 +112,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Pecans",

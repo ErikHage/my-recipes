@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2.5
       },
       "name": "Paprika",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Salt",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Garlic Powder",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Black Pepper",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Onion Powder",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Cayenne Pepper",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Dried Oregano",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Dried Thyme",

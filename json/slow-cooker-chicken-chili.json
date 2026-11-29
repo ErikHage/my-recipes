@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": 1
       },
       "name": "Boneless Skinless Chicken",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Olive Oil",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Garlic Powder",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 2
       },
       "name": "Cumin",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Oregano",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Black Pepper",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Cayenne Pepper",

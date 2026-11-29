@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 6
       },
       "name": "Butter",

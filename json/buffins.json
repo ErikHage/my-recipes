@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 3
       },
       "name": "Honey",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "pinch",
+        "kind": "pinches",
         "value": 1
       },
       "name": "Salt",

@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 5
       },
       "name": "Light Brown Sugar",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 5
       },
       "name": "Sugar",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 0.5
       },
       "name": "Black Pepper",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 0.5
       },
       "name": "Onion Powder",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 0.5
       },
       "name": "Ground Mustard",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Lemon Juice",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Worcestershire Sauce",

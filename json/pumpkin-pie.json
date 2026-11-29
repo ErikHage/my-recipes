@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Ground Ginger",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Nutmeg",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",

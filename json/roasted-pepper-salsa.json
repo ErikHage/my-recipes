@@ -65,7 +65,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""
@@ -81,7 +81,7 @@
     {
       "name": "Olive Oil",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": ""
@@ -89,7 +89,7 @@
     {
       "name": "Chili Powder",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "optional"

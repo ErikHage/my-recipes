@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "gallon",
+        "kind": "gallons",
         "value": 1
       },
       "name": "Water",

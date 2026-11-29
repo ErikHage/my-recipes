@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Butter",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "All Purpose Flour",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "Sugar",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Sour Cream",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Baking Soda",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Orange Extract",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Almond Extract",

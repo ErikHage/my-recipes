@@ -33,7 +33,7 @@
     {
       "name": "Brown Sugar",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""
@@ -41,7 +41,7 @@
     {
       "name": "Cooking Wine",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": ""
@@ -49,7 +49,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "pinch",
+        "kind": "pinches",
         "value": ""
       },
       "notes": ""

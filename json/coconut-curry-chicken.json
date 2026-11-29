@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Curry Powder",
@@ -88,7 +88,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Garam Marsala",
@@ -104,7 +104,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Water",
@@ -112,7 +112,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1.5
       },
       "name": "Tapioca Flour",

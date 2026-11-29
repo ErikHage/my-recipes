@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": 1
       },
       "name": "Unsalted Butter",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": 1
       },
       "name": "Milk Chocolate Chips",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Vanilla Extract",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Baking Powder",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Salt",

@@ -41,7 +41,7 @@
     {
       "name": "Ground Cinnamon",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "divided 1/2 and 1/2"
@@ -65,7 +65,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "pinch",
+        "kind": "pinches",
         "value": ""
       },
       "notes": ""

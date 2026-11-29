@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "gallon",
+        "kind": "gallons",
         "value": 1
       },
       "name": "Vegetable Stock",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Black Peppercorns",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1.5
       },
       "name": "Allspice Berries",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1.5
       },
       "name": "Candied Ginger",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "gallon",
+        "kind": "gallons",
         "value": 1
       },
       "name": "Heavily Iced Water",
@@ -112,7 +112,7 @@
     },
     {
       "quantity": {
-        "kind": "springs",
+        "kind": "sprigs",
         "value": 4
       },
       "name": "Rosemary",

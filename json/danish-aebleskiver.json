@@ -25,7 +25,7 @@
     {
       "name": "Baking Powder",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""
@@ -33,7 +33,7 @@
     {
       "name": "Granulated Sugar",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "0.5"
       },
       "notes": ""
@@ -41,7 +41,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.25"
       },
       "notes": ""
@@ -65,7 +65,7 @@
     {
       "name": "Butter",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": "melted, plus more for cooking"

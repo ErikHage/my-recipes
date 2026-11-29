@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "package",
+        "kind": "packages",
         "value": 1
       },
       "name": "Yellow Cake Mix",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Sugar",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Ground Cinnamon",

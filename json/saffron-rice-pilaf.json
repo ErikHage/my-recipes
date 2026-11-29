@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Vegetable Oil",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Pistacios",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Dried Cranberries",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 4
       },
       "name": "Raisins",
@@ -96,7 +96,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "7 spice mix",
@@ -112,7 +112,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Butter (or Ghee)",
@@ -120,7 +120,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Almonds",
@@ -128,7 +128,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Pine Nuts",
@@ -136,7 +136,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Cashews",

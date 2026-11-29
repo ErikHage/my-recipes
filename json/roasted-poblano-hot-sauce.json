@@ -49,7 +49,7 @@
     {
       "name": "Garlic",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "minced"
@@ -65,7 +65,7 @@
     {
       "name": "Lime Juice",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": ""
@@ -73,7 +73,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "more to taste"
@@ -81,7 +81,7 @@
     {
       "name": "Ground Cumin",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": "optional"
@@ -97,7 +97,7 @@
     {
       "name": "Neutral Oil",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""

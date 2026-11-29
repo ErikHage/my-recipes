@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "crust",
+        "kind": "crusts",
         "value": 1
       },
       "name": "Pizza Dough",

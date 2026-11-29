@@ -17,7 +17,7 @@
     {
       "name": "Tomatillos",
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": "1"
       },
       "notes": "husks removed and rinsed"
@@ -41,7 +41,7 @@
     {
       "name": "White Onion",
       "quantity": {
-        "kind": "large ",
+        "kind": "large",
         "value": "0.5"
       },
       "notes": "peeled and separated"
@@ -49,7 +49,7 @@
     {
       "name": "Canola Oil",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1.5"
       },
       "notes": ""
@@ -57,7 +57,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": "add more to taste at the end"
@@ -65,7 +65,7 @@
     {
       "name": "Cilantro",
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": "1"
       },
       "notes": "fresh, packed, with stems"

@@ -17,7 +17,7 @@
     {
       "name": "Butter",
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": "3"
       },
       "notes": ""
@@ -41,7 +41,7 @@
     {
       "name": "Ginger",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "minced"
@@ -65,7 +65,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""

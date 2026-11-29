@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 2
       },
       "name": "Powdered Sugar",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Vanilla Extract",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Lemon Juice",

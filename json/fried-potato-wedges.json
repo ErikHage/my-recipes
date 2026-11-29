@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "Large",
+        "kind": "large",
         "value": 2
       },
       "name": "Potatoes",

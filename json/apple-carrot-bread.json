@@ -120,7 +120,7 @@
     },
     {
       "quantity": {
-        "kind": "pinch",
+        "kind": "pinches",
         "value": 1
       },
       "name": "Salt",

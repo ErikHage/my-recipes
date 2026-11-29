@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Coconut Oil",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "dash",
+        "kind": "dashes",
         "value": 1
       },
       "name": "Salt",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "dash",
+        "kind": "dashes",
         "value": 1
       },
       "name": "Pepper",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "dash",
+        "kind": "dashes",
         "value": 1
       },
       "name": "Cayenne Pepper",

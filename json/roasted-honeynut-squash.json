@@ -33,7 +33,7 @@
     {
       "name": "Apple Cider Vinegar",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": ""
@@ -41,7 +41,7 @@
     {
       "name": "Maple Syrup",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": ""
@@ -49,7 +49,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.25"
       },
       "notes": ""
@@ -57,7 +57,7 @@
     {
       "name": "Cinnamon",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.125"
       },
       "notes": ""
@@ -65,7 +65,7 @@
     {
       "name": "Thyme",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": "fresh leaves"

@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Fresh Parsely",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Large",
+        "kind": "large",
         "value": 1
       },
       "name": "Egg",

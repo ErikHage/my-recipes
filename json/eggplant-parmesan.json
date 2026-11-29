@@ -17,7 +17,7 @@
     {
       "name": "Eggplant",
       "quantity": {
-        "kind": "Large",
+        "kind": "large",
         "value": "2"
       },
       "notes": "sliced into 24 rounds (about 1/2\" thick)"
@@ -25,7 +25,7 @@
     {
       "name": "Egg",
       "quantity": {
-        "kind": "Large",
+        "kind": "large",
         "value": "2"
       },
       "notes": ""
@@ -33,7 +33,7 @@
     {
       "name": "Whole Milk",
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": "2"
       },
       "notes": "or whatever milk, plant based is ok"
@@ -41,7 +41,7 @@
     {
       "name": "Kosher Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": "divided 1/2 and 1/2"
@@ -57,7 +57,7 @@
     {
       "name": "Black Pepper",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": "divided 1/4 and 1/4"
@@ -65,7 +65,7 @@
     {
       "name": "Italian Seasoning",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "1"
       },
       "notes": ""

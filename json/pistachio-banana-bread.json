@@ -65,7 +65,7 @@
     {
       "name": "Baking Powder",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "3"
       },
       "notes": ""
@@ -89,7 +89,7 @@
     {
       "name": "Milk or Water",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "3"
       },
       "notes": "for glaze topping"

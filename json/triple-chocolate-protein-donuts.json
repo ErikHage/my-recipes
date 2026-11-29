@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Baking Powder",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Cocoa",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "scoop",
+        "kind": "scoops",
         "value": 1
       },
       "name": "Chocolate Protein Powder",

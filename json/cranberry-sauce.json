@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": 1
       },
       "name": "Fresh Crandberries",

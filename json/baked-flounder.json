@@ -25,7 +25,7 @@
     {
       "name": "Olive Oil",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": ""
@@ -33,7 +33,7 @@
     {
       "name": "Salt",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""
@@ -41,7 +41,7 @@
     {
       "name": "Black Pepper",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""
@@ -49,7 +49,7 @@
     {
       "name": "Paprika",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.5"
       },
       "notes": ""
@@ -57,7 +57,7 @@
     {
       "name": "Parsley",
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": "0.75"
       },
       "notes": "divided 1/2 and 1/4 (optional)"
@@ -89,7 +89,7 @@
     {
       "name": "Lemon Juice",
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": "1"
       },
       "notes": ""

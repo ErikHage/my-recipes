@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Lemon Juice",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "package",
+        "kind": "packages",
         "value": 1
       },
       "name": "Pectin",

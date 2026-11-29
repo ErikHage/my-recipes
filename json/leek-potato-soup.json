@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "pound",
+        "kind": "pounds",
         "value": 1
       },
       "name": "Leeks",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "Tbsp",
+        "kind": "tablespoons",
         "value": 3
       },
       "name": "Unsalted Butter",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "tsp",
+        "kind": "teaspoons",
         "value": 0.25
       },
       "name": "Kosher Salt",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "quart",
+        "kind": "quarts",
         "value": 1
       },
       "name": "Vegetable Broth",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Heavy Cream",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Buttermilk",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "tsp",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "White Pepper",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "Tbsp",
+        "kind": "tablespoons",
         "value": 1
       },
       "name": "Chives",

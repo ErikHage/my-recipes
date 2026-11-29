@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "ounce",
+        "kind": "ounces",
         "value": 8
       },
       "name": "Elbow Macaroni",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 6
       },
       "name": "Butter",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 3
       },
       "name": "Flour",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 3
       },
       "name": "Milk",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "ounce",
+        "kind": "ounces",
         "value": 12
       },
       "name": "Cheese",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Salt",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Breadcrumbs",

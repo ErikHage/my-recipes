@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 2
       },
       "name": "Basil Leaves",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.25
       },
       "name": "Minced Garlic",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Pine Nuts",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Parmesan Cheese",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.25
       },
       "name": "Extra Virgin Olive Oil",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.5
       },
       "name": "Heavy Cream",

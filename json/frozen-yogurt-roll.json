@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "box",
+        "kind": "boxes",
         "value": 1
       },
       "name": "Angel Food Cake Mix",

@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 2
       },
       "name": "Flour",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1.5
       },
       "name": "Baking Soda",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1
       },
       "name": "Sugar",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.75
       },
       "name": "Unsalted Butter",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 1
       },
       "name": "Vanilla Extract",
@@ -80,7 +80,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.5
       },
       "name": "Chopped Nuts",

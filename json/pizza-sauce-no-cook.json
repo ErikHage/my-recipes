@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Oregano",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoons",
+        "kind": "tablespoons",
         "value": 2
       },
       "name": "Italian Seasoning",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Garlic Powder",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.5
       },
       "name": "Onion Powder",
@@ -64,7 +64,7 @@
     },
     {
       "quantity": {
-        "kind": "Tablespoon",
+        "kind": "tablespoons",
         "value": 0.5
       },
       "name": "Salt",
@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "teaspoon",
+        "kind": "teaspoons",
         "value": 0.25
       },
       "name": "Fresh Ground Black Pepper",

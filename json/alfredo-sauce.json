@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.25
       },
       "name": "Butter",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1.5
       },
       "name": "Milk",
@@ -32,7 +32,7 @@
     },
     {
       "quantity": {
-        "kind": "clove",
+        "kind": "cloves",
         "value": 1
       },
       "name": "Garlic",
@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 1.5
       },
       "name": "Parmesan Cheese",
@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "cup",
+        "kind": "cups",
         "value": 0.25
       },
       "name": "Parsley",
