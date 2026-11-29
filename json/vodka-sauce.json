@@ -17,7 +17,7 @@
     {
       "name": "Tomato Sauce",
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 29
       },
       "notes": "A 29 oz. can"

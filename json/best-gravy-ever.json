@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 24
       },
       "name": "Chicken Stock",
@@ -24,7 +24,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 8
       },
       "name": "Red Wine",

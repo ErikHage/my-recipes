@@ -72,7 +72,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 8
       },
       "name": "White Wine",

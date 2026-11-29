@@ -41,7 +41,7 @@
     {
       "name": "Chunky Salsa",
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": "32"
       },
       "notes": ""

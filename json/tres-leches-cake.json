@@ -73,7 +73,7 @@
     {
       "name": "Evaporated Milk",
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": "12"
       },
       "notes": ""
@@ -81,7 +81,7 @@
     {
       "name": "Sweetened Condensed Milk",
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": "14"
       },
       "notes": ""

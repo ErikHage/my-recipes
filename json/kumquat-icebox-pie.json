@@ -17,7 +17,7 @@
     {
       "name": "Sweetened Condensed Milk",
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": "14"
       },
       "notes": ""

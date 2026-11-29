@@ -48,7 +48,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 0.5
       },
       "name": "Banana Liqueur",
@@ -56,7 +56,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 1
       },
       "name": "Dark Rum",

@@ -104,7 +104,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 15
       },
       "name": "Tomato Sauce",

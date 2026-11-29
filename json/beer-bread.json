@@ -40,7 +40,7 @@
     },
     {
       "quantity": {
-        "kind": "ounces",
+        "kind": "fluid ounces",
         "value": 12
       },
       "name": "Beer",
