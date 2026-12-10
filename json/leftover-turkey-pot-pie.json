@@ -1,0 +1,194 @@
+{
+  "recipeId": "45c4eae2-5a02-412c-b242-d3c752c7e582",
+  "recipeName": "Leftover Turkey Pot Pie",
+  "prep": {
+    "kind": "minutes",
+    "value": 25
+  },
+  "cook": {
+    "kind": "minutes",
+    "value": 45
+  },
+  "yield": {
+    "kind": "servings",
+    "value": 12
+  },
+  "ingredients": [
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 2
+      },
+      "name": "Frozen Peas and Carrots",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 2
+      },
+      "name": "Frozen Green Beans",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 1
+      },
+      "name": "Celery",
+      "notes": "sliced"
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.67
+      },
+      "name": "Butter",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.67
+      },
+      "name": "Onion",
+      "notes": "diced"
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.67
+      },
+      "name": "All-Purpose Flour",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 1
+      },
+      "name": "Salt",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 1
+      },
+      "name": "Ground Black Pepper",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "name": "Celery Seed",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "name": "Onion Powder",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "name": "Italian Seasoning",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 1.75
+      },
+      "name": "Chicken Broth",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 1.33
+      },
+      "name": "Milk",
+      "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 4
+      },
+      "name": "Cooked Turkey",
+      "notes": "leftover, cubed"
+    },
+    {
+      "quantity": {
+        "kind": "packages",
+        "value": 2
+      },
+      "name": "Double-Crust Pie Pastry",
+      "notes": "14.1 oz each, for 9-inch pies"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "id": 2,
+      "text": "Put peas, carrots, green beans, and celery in a large saucepan, cover with water, and bring to a boil. Simmer over medium-low until tender, about 8 minutes. Drain and set aside."
+    },
+    {
+      "id": 3,
+      "text": "Melt butter in a large saucepan over medium heat. Cook onion until translucent, about 5 minutes."
+    },
+    {
+      "id": 4,
+      "text": "Whisk in flour, salt, pepper, celery seed, onion powder, and Italian seasoning. Cook about 1 minute until a smooth paste forms."
+    },
+    {
+      "id": 5,
+      "text": "Slowly whisk in broth and milk. Simmer, whisking constantly, until thick and smooth, 3-5 minutes."
+    },
+    {
+      "id": 6,
+      "text": "Remove from heat and fold in the drained vegetables and turkey."
+    },
+    {
+      "id": 7,
+      "text": "Line two 9-inch pie plates with a bottom crust each. Divide filling between them, top with remaining crusts, then trim, seal, and crimp edges. Cut a few slits in each top to vent. Set pies on rimmed baking sheets."
+    },
+    {
+      "id": 8,
+      "text": "Bake 15 minutes. Shield edges with foil if browning too fast, then bake 15-20 minutes more until crust is golden, filling bubbles, and center reaches 165°F."
+    },
+    {
+      "id": 9,
+      "text": "Let cool 10 minutes before slicing."
+    }
+  ],
+  "keywords": [
+    "turkey",
+    "pot pie",
+    "leftovers",
+    "thanksgiving",
+    "dinner"
+  ],
+  "nutrition": {
+    "servingSize": {
+      "type": "slice",
+      "value": 1
+    },
+    "calories": 539,
+    "fats": 33,
+    "carbohydrates": 40,
+    "sugars": 3,
+    "protein": 20
+  }
+}
