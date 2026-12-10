@@ -162,8 +162,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "donut",
+      "value": 1
     },
     "calories": 153,
     "fats": 8.5,

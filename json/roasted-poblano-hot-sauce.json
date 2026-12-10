@@ -151,7 +151,7 @@
       "value": 1
     },
     "calories": 3,
-    "fats": null,
+    "fats": 0.1,
     "carbohydrates": 0.6,
     "sugars": 0.2,
     "protein": 0.1

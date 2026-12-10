@@ -58,13 +58,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "cup",
+      "value": 0.25
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 214,
+    "fats": 22,
+    "carbohydrates": 3.8,
+    "sugars": 1.1,
+    "protein": 2.5
   }
 }

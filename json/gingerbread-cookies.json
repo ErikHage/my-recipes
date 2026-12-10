@@ -156,8 +156,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "cookie",
+      "value": 1
     },
     "calories": 129,
     "fats": 3.1,

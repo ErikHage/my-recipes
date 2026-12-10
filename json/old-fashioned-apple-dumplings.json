@@ -146,8 +146,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "dumpling",
+      "value": 1
     },
     "calories": 768,
     "fats": 37.1,

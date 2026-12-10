@@ -124,13 +124,13 @@
   "keywords": [],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "slice",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 337,
+    "fats": 14,
+    "carbohydrates": 47,
+    "sugars": 38,
+    "protein": 6.6
   }
 }

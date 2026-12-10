@@ -197,8 +197,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "piece",
+      "value": 1
     },
     "calories": 384,
     "fats": 19.6,

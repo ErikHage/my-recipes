@@ -138,8 +138,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "bar",
+      "value": 1
     },
     "calories": 301,
     "fats": 16.7,

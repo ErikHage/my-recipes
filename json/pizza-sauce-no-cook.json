@@ -102,8 +102,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "serving",
+      "value": 1
     },
     "calories": 14,
     "fats": 0.3,

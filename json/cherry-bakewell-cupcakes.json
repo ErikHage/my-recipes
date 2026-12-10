@@ -157,8 +157,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "cupcake",
+      "value": 1
     },
     "calories": 303,
     "fats": 9.5,

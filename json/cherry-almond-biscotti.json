@@ -206,8 +206,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "biscuit",
+      "value": 1
     },
     "calories": 126,
     "fats": 3.5,

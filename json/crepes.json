@@ -79,13 +79,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "crepe",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 102,
+    "fats": 5.1,
+    "carbohydrates": 10,
+    "sugars": 1,
+    "protein": 3.2
   }
 }

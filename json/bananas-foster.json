@@ -105,13 +105,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "serving",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 893,
+    "fats": 39,
+    "carbohydrates": 110,
+    "sugars": 89,
+    "protein": 8.6
   }
 }

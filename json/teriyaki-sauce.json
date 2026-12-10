@@ -117,13 +117,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "Tablespoon",
+      "value": 2
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 39,
+    "fats": 0,
+    "carbohydrates": 9.2,
+    "sugars": 7.7,
+    "protein": 0.5
   }
 }

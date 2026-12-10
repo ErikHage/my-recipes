@@ -75,13 +75,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "cherry",
+      "value": 1
     },
     "calories": 18,
-    "fats": null,
+    "fats": 0,
     "carbohydrates": 5,
     "sugars": 4,
-    "protein": null
+    "protein": 0.1
   }
 }

@@ -96,13 +96,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "tortilla",
+      "value": 1
     },
     "calories": 193,
     "fats": 8.9,
     "carbohydrates": 24.3,
-    "sugars": null,
+    "sugars": 0.1,
     "protein": 3.3
   }
 }

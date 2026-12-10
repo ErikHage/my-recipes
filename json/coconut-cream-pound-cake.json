@@ -136,13 +136,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "slice",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 736,
+    "fats": 35,
+    "carbohydrates": 98,
+    "sugars": 68,
+    "protein": 9.8
   }
 }

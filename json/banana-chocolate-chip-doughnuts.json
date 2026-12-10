@@ -148,13 +148,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "doughnut",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 245,
+    "fats": 9.1,
+    "carbohydrates": 38,
+    "sugars": 19,
+    "protein": 5.1
   }
 }

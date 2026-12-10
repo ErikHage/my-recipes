@@ -105,8 +105,8 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "pop",
+      "value": 1
     },
     "calories": 73,
     "fats": 0.5,

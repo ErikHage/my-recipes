@@ -124,13 +124,13 @@
   ],
   "nutrition": {
     "servingSize": {
-      "type": "",
-      "value": null
+      "type": "cookie",
+      "value": 1
     },
-    "calories": null,
-    "fats": null,
-    "carbohydrates": null,
-    "sugars": null,
-    "protein": null
+    "calories": 107,
+    "fats": 5.4,
+    "carbohydrates": 14,
+    "sugars": 5.6,
+    "protein": 1.3
   }
 }
