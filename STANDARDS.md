@@ -1,0 +1,100 @@
+# Recipe Standards
+
+Every recipe is one JSON file in `json/`. recipes-service and voracious-appetite-app read these
+files, and recipes-service scales them, so the rules below are what those readers rely on.
+
+## File
+
+- **Name:** the recipe name in lowercase kebab case, e.g. `leftover-turkey-pot-pie.json`. The
+  service builds the display name from the filename, so the two should match.
+- **Format:** two-space indented JSON.
+- **Top-level keys, in this order:** `recipeId`, `recipeName`, `prep`, `cook`, `yield`,
+  `ingredients`, `steps`, `keywords`, `nutrition`.
+
+## Fields
+
+### `recipeId`
+
+A new random (version 4) UUID, in lowercase. No two recipes share an id.
+
+### `recipeName`
+
+Title case, e.g. `Caramelized Sweet Potatoes`.
+
+### `prep` and `cook`
+
+`{ "kind": "minutes" | "hours", "value": <number> }`. The kind is always plural, even for 1.
+
+### `yield`
+
+`{ "kind": <plural noun>, "value": <number> }`, e.g. `servings`, `cups`, `loaves`, `cookies`.
+The kind is lowercase and plural whatever the value. Scaling multiplies the value but keeps the
+kind, so a singular kind reads wrong ("2 loaf").
+
+### `ingredients`
+
+Each ingredient is `{ "name", "quantity": { "kind", "value" }, "notes" }`.
+
+- **`name`:** title case, e.g. `Ground Black Pepper`.
+- **`quantity.value`:** a number, e.g. `0.5`, not `"0.5"`. Write thirds as `0.33` or `0.67`.
+  The scaler snaps values near a third or an eighth to the exact amount.
+- **`quantity.kind`:**
+  - **Always lowercase, trimmed and plural**, whatever the value: `1` is stored as `cups`, not
+    `cup`. Whether to show the singular is up to the app.
+  - **Units of measure use their full name**, not an abbreviation: `teaspoons`, `tablespoons`,
+    `cups`, `pints`, `quarts`, `gallons`, `ounces`, `fluid ounces`, `pounds`, `grams`,
+    `pinches`, `dashes`.
+  - **`ounces` is weight and `fluid ounces` is volume.** Use `fluid ounces` for liquids (milk,
+    broth, beer, tomato sauce, syrups), because the scaler converts the two differently.
+    Something measured by weight stays `ounces`, and its notes should say "by weight".
+  - **Count nouns are plural too:** `cloves`, `cans`, `packages`, `sticks`, `slices`, `sprigs`.
+  - **A size word goes in the kind as is:** `large`, `medium`, `small`.
+  - **A plain count has an empty kind:** `""` with value `4` for 4 sweet potatoes.
+- **`notes`:** lowercase preparation or alternatives, e.g. `"diced"`, `"or half and half"`,
+  `"optional"`. Use `""` when there is nothing to say.
+
+### `steps`
+
+`{ "id": <number>, "text": <string> }`, numbered from 1 with no gaps.
+
+- **One action, or a short group of actions, per step**, written as full sentences that end
+  with a full stop.
+- **Temperatures are written like `400°F`.**
+- **Times and ranges are written like `15-20 minutes`**, lowest first.
+- **Refer only to ingredients in the list.** If a step mentions optional ingredients, the list
+  has them, with `"optional"` in their notes.
+
+### `keywords`
+
+A list of lowercase words or short phrases for search, usually 2 to 5, e.g. `sweet potato`,
+`oven`, `dessert`.
+
+### `nutrition`
+
+```json
+"nutrition": {
+  "servingSize": { "type": "cup", "value": 0.75 },
+  "calories": 225,
+  "fats": 9.4,
+  "carbohydrates": 32.6,
+  "sugars": 8.4,
+  "protein": 2.7
+}
+```
+
+- **Every recipe has a `nutrition` block, with all six keys.**
+- **`servingSize.type` is lowercase and singular**, e.g. `serving`, `slice`, `cup`, `cookie`,
+  `half`. `servingSize.value` is a number, e.g. `0.75` for ¾ cup or `2` for two halves.
+- **Calories are kilocalories, and the other values are grams**, all for one serving size.
+- **The numbers are for the recipe as written**, divided by the yield. They are not scaled.
+
+## Known exceptions
+
+Some older recipes were written before these rules and haven't been brought up to them yet.
+Copy these rules, not an existing file:
+
+- Some quantity values are strings (`"2"`).
+- Some steps are numbered from 0.
+- Some temperatures are written as `350 F` or `350 degrees F`.
+- Some serving size types are capitalised or empty (`Tablespoon`, `""`).
+- A few kinds have a size in them (`4 oz`, `15 oz cans`).
