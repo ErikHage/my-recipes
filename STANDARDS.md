@@ -3,6 +3,10 @@
 Every recipe is one JSON file in `json/`. recipes-service and voracious-appetite-app read these
 files, and recipes-service scales them, so the rules below are what those readers rely on.
 
+recipes-service checks a recipe against these rules at `POST /api/recipes-service/recipes/validate`,
+and voracious-appetite-app's Recipe editor calls it. Each problem it reports names the heading
+its rule comes from here.
+
 ## File
 
 - **Name:** the recipe name in lowercase kebab case, e.g. `leftover-turkey-pot-pie.json`. The
