@@ -1,0 +1,99 @@
+{
+  "recipeId": "c0061d7f-60b5-4593-8637-d8e0a534e2c7",
+  "recipeName": "Caramelized Sweet Potatoes",
+  "prep": {
+    "kind": "minutes",
+    "value": 5
+  },
+  "cook": {
+    "kind": "minutes",
+    "value": 40
+  },
+  "yield": {
+    "kind": "servings",
+    "value": 4
+  },
+  "ingredients": [
+    {
+      "name": "Sweet Potatoes",
+      "quantity": {
+        "kind": "",
+        "value": 4
+      },
+      "notes": "medium, scrubbed and dried"
+    },
+    {
+      "name": "Olive Oil",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 2
+      },
+      "notes": "or melted butter"
+    },
+    {
+      "name": "Salt",
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "notes": ""
+    },
+    {
+      "name": "Black Pepper",
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.25
+      },
+      "notes": "fresh ground"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "text": "Preheat the oven to 400°F."
+    },
+    {
+      "id": 2,
+      "text": "Line a tray with parchment paper or lightly grease a bare metal pan."
+    },
+    {
+      "id": 3,
+      "text": "Halve the potatoes lengthwise."
+    },
+    {
+      "id": 4,
+      "text": "Brush the cut side of the potatoes with the oil, then sprinkle evenly with salt and pepper."
+    },
+    {
+      "id": 5,
+      "text": "Place cut side down on the tray, leaving at least an inch of space between them (so they roast instead of steam)."
+    },
+    {
+      "id": 6,
+      "text": "Roast for 35-45 minutes without flipping (they are ready when a fork slides easily into the thickest part of the potato and the edges are deeply browned)."
+    },
+    {
+      "id": 7,
+      "text": "Let them sit on the pan for 5 minutes so the caramelized crust sets and releases easily from the parchment."
+    },
+    {
+      "id": 8,
+      "text": "Flip cut side up and serve warm."
+    }
+  ],
+  "keywords": [
+    "sweet potato",
+    "oven"
+  ],
+  "nutrition": {
+    "servingSize": {
+      "type": "half",
+      "value": 2
+    },
+    "calories": 163,
+    "fats": 7,
+    "carbohydrates": 24,
+    "sugars": 7.4,
+    "protein": 2.3
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "recipeId": "50753869-817f-4fd2-b849-1ee2fdaf06f8",
+  "recipeName": "Stovetop Mashed Sweet Potatoes",
+  "prep": {
+    "kind": "minutes",
+    "value": 10
+  },
+  "cook": {
+    "kind": "minutes",
+    "value": 30
+  },
+  "yield": {
+    "kind": "servings",
+    "value": 6
+  },
+  "ingredients": [
+    {
+      "name": "Sweet Potatoes",
+      "quantity": {
+        "kind": "pounds",
+        "value": 2
+      },
+      "notes": "peeled"
+    },
+    {
+      "name": "Butter",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 3
+      },
+      "notes": "cut into pieces"
+    },
+    {
+      "name": "Heavy Cream",
+      "quantity": {
+        "kind": "cups",
+        "value": 0.25
+      },
+      "notes": "or half and half, or whole milk, warmed slightly"
+    },
+    {
+      "name": "Maple Syrup",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 1
+      },
+      "notes": "or double it!"
+    },
+    {
+      "name": "Salt",
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "notes": "to taste"
+    },
+    {
+      "name": "Black Pepper",
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 0.5
+      },
+      "notes": "to taste"
+    },
+    {
+      "name": "Cinnamon",
+      "quantity": {
+        "kind": "pinches",
+        "value": 1
+      },
+      "notes": "optional"
+    },
+    {
+      "name": "Nutmeg",
+      "quantity": {
+        "kind": "pinches",
+        "value": 1
+      },
+      "notes": "optional"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "text": "Cut the sweet potatoes into 1 inch chunks."
+    },
+    {
+      "id": 2,
+      "text": "Put the chunks in a large pot and cover with cold water by about 1 inch."
+    },
+    {
+      "id": 3,
+      "text": "Bring to a boil over high heat, then reduce to a simmer and cook for 15-20 minutes until fork-tender."
+    },
+    {
+      "id": 4,
+      "text": "Drain the water thoroughly and return the potatoes to the warm pot for 1-2 minutes so excess water can evaporate."
+    },
+    {
+      "id": 5,
+      "text": "Add the butter, salt, pepper, maple syrup, and optional spices."
+    },
+    {
+      "id": 6,
+      "text": "Mash with a potato masher or hand mixer, splashing in the heavy cream gradually until smooth and creamy."
+    },
+    {
+      "id": 7,
+      "text": "Check seasoning and add extra salt, pepper, or butter on top before serving."
+    }
+  ],
+  "keywords": [
+    "sweet potato",
+    "mash",
+    "stove"
+  ],
+  "nutrition": {
+    "servingSize": {
+      "type": "cup",
+      "value": 0.75
+    },
+    "calories": 225,
+    "fats": 9.4,
+    "carbohydrates": 32.6,
+    "sugars": 8.4,
+    "protein": 2.7
+  }
+}
