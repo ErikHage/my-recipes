@@ -1,0 +1,89 @@
+{
+  "recipeId": "b3e126ae-f8e3-49d1-be63-df0a26971b01",
+  "recipeName": "Crispy Oven Fries",
+  "prep": {
+    "kind": "minutes",
+    "value": 40
+  },
+  "cook": {
+    "kind": "minutes",
+    "value": 40
+  },
+  "yield": {
+    "kind": "servings",
+    "value": 4
+  },
+  "ingredients": [
+    {
+      "name": "Baking Potatoes",
+      "quantity": {
+        "kind": "large",
+        "value": 4
+      },
+      "notes": "scrubbed, skin on"
+    },
+    {
+      "name": "Olive Oil",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 2
+      },
+      "notes": "up to 3"
+    },
+    {
+      "name": "Seasoned Salt",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 1
+      },
+      "notes": "or lemon pepper"
+    }
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "text": "Preheat the oven to 375°F and line a baking sheet with parchment paper."
+    },
+    {
+      "id": 2,
+      "text": "Cut the potatoes into fries of the size you like, leaving the skin on."
+    },
+    {
+      "id": 3,
+      "text": "Soak the fries in cold water for at least 30 minutes."
+    },
+    {
+      "id": 4,
+      "text": "Drain the fries and dry them very well."
+    },
+    {
+      "id": 5,
+      "text": "Toss the fries with the oil and seasoning, then spread them on the pan in a single layer."
+    },
+    {
+      "id": 6,
+      "text": "Bake for 20 minutes."
+    },
+    {
+      "id": 7,
+      "text": "Raise the oven to 425°F and bake for 20-25 minutes more, until golden."
+    }
+  ],
+  "keywords": [
+    "potato",
+    "fries",
+    "oven",
+    "side"
+  ],
+  "nutrition": {
+    "servingSize": {
+      "type": "serving",
+      "value": 1
+    },
+    "calories": 350,
+    "fats": 7.1,
+    "carbohydrates": 64,
+    "sugars": 2.3,
+    "protein": 7.9
+  }
+}
