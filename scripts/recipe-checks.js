@@ -5,7 +5,7 @@
  * marker format changes, change both.
  */
 
-const MARKER = /\{\{(.*?)\}\}/g;
+const MARKER = /\{\{([^{}\n]*)\}\}/g;
 const AMOUNT = /^(\d+(?:\.\d+)?)(?: (\S(?:.*\S)?))?$/;
 
 const isAmount = (text) => {
@@ -23,7 +23,7 @@ const markerProblems = (recipe) => listOf(recipe.steps).flatMap((step, i) => {
     if (!isAmount(content)) malformed.push(marker);
     return '';
   });
-  malformed.push(...(rest.match(/\{\{|\}\}/g) ?? []));
+  malformed.push(...(rest.match(/\{+|\}+/g) ?? []));
 
   return malformed.map((marker) => `step ${i + 1}: "${marker}" is not an amount. Write it like {{0.5 cups}} or {{4}}.`);
 });

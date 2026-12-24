@@ -24,6 +24,14 @@ describe('markerProblems', () => {
   });
 });
 
+describe('markerProblems, with stray braces', () => {
+  ['{{1 cups flour and {{2 cups}}', '{{{1 cups}}}', '{1 cups}'].forEach((text) => {
+    it(`reports "${text}"`, () => {
+      assert.notEqual(markerProblems(aRecipe({ steps: [text] })).length, 0);
+    });
+  });
+});
+
 describe('idProblems', () => {
   const id = '3f2b8c1e-9d4a-4b6e-8f1a-2c3d4e5f6a7b';
   const lines = (...paths) => paths.map((path) => ({ path, text: `  "recipeId": "${id}",` }));
