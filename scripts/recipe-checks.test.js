@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const { describe, it } = require('node:test');
 
-const { changedIngredientProblems, markerProblems } = require('./recipe-checks');
+const { changedIngredientProblems, idProblems, markerProblems } = require('./recipe-checks');
 
 const aRecipe = ({ ingredients = [['Milk', 1, 'cups']], steps = ['Add the {{1 cups}} milk.'], notes = '' } = {}) => ({
   ingredients: ingredients.map(([name, value, kind]) => ({ name, quantity: { kind, value }, notes })),
@@ -21,6 +21,30 @@ describe('markerProblems', () => {
       assert.equal(problems.length, 1);
       assert.match(problems[0], /^step 2: /);
     });
+  });
+});
+
+describe('idProblems', () => {
+  const id = '3f2b8c1e-9d4a-4b6e-8f1a-2c3d4e5f6a7b';
+  const lines = (...paths) => paths.map((path) => ({ path, text: `  "recipeId": "${id}",` }));
+
+  it('accepts an id that only this recipe has', () => {
+    assert.deepEqual(idProblems('json/a.json', { recipeId: id }, lines('json/a.json')), []);
+  });
+
+  [undefined, null, '', 7, 'nope', id.toUpperCase(), '3f2b8c1e-9d4a-1b6e-8f1a-2c3d4e5f6a7b', ` ${id}`].forEach((bad) => {
+    it(`reports an id of ${JSON.stringify(bad)}`, () => {
+      const problems = idProblems('json/a.json', { recipeId: bad }, []);
+      assert.equal(problems.length, 1);
+      assert.match(problems[0], /^recipeId /);
+    });
+  });
+
+  it('names each other recipe that has the id', () => {
+    const problems = idProblems('json/b.json', { recipeId: id }, lines('json/a.json', 'json/b.json', 'json/c.json'));
+    assert.equal(problems.length, 2);
+    assert.match(problems[0], /json\/a\.json/);
+    assert.match(problems[1], /json\/c\.json/);
   });
 });
 

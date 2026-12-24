@@ -11,10 +11,11 @@ node scripts/setup.js
 
 It turns on the pre-commit check, which looks at the recipes you are committing and stops the commit when:
 
+- **a `recipeId` is missing, is not a lowercase version 4 UUID, or is in another recipe too.** The site leaves such a recipe out
 - **a step has a marker that is not an amount**, e.g. `{{half cup}}`
 - **an ingredient changed but no step did.** That is an ingredient that was added, removed or renamed, or that has a new amount. A change to its notes does not count
 
-If no step needs to change, commit with `git commit --no-verify`.
+If only an ingredient is reported, and no step needs to change, commit with `git commit --no-verify`.
 
 The check cannot tell which step an ingredient belongs to. When any step changed, it passes.
 
