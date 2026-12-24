@@ -18,7 +18,7 @@
       "name": "Eggplant",
       "quantity": {
         "kind": "large",
-        "value": "2"
+        "value": 2
       },
       "notes": "sliced into 24 rounds (about 1/2\" thick)"
     },
@@ -26,7 +26,7 @@
       "name": "Egg",
       "quantity": {
         "kind": "large",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -34,7 +34,7 @@
       "name": "Whole Milk",
       "quantity": {
         "kind": "tablespoons",
-        "value": "2"
+        "value": 2
       },
       "notes": "or whatever milk, plant based is ok"
     },
@@ -42,7 +42,7 @@
       "name": "Kosher Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": "divided 1/2 and 1/2"
     },
@@ -50,7 +50,7 @@
       "name": "Panko Breadcrumbs",
       "quantity": {
         "kind": "cups",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -58,7 +58,7 @@
       "name": "Black Pepper",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": "divided 1/4 and 1/4"
     },
@@ -66,7 +66,7 @@
       "name": "Italian Seasoning",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -74,7 +74,7 @@
       "name": "Olive Oil",
       "quantity": {
         "kind": "cups",
-        "value": "0.25"
+        "value": 0.25
       },
       "notes": ""
     },
@@ -82,7 +82,7 @@
       "name": "Marinara Sauce",
       "quantity": {
         "kind": "cups",
-        "value": "4"
+        "value": 4
       },
       "notes": ""
     },
@@ -90,7 +90,7 @@
       "name": "Fresh Mozzarella",
       "quantity": {
         "kind": "ounces",
-        "value": "16"
+        "value": 16
       },
       "notes": "cut into 24 slices"
     },
@@ -98,75 +98,75 @@
       "name": "Parmesan Cheese",
       "quantity": {
         "kind": "cups",
-        "value": "1"
+        "value": 1
       },
       "notes": "grated"
     }
   ],
   "steps": [
     {
-      "id": 0,
-      "text": "Preheat oven to 400°F"
-    },
-    {
       "id": 1,
-      "text": "Get out two rimmed baking sheets and spread 2 tablespoons of olive oil on each"
+      "text": "Preheat oven to 400°F."
     },
     {
       "id": 2,
-      "text": "In a shallow bowl, beat the eggs (2) with the milk (2 tablespoons), ½ teaspoon kosher salt, and ¼ teaspoon black pepper"
+      "text": "Get out two rimmed baking sheets and spread 2 tablespoons of olive oil on each."
     },
     {
       "id": 3,
-      "text": "In another shallow bowl, mix the panko breadcrumbs (1 cup) with the Italian seasoning (1 teaspoon), and the remaining ½ teaspoon kosher salt and ¼ teaspoon black pepper"
+      "text": "In a shallow bowl, beat the eggs (2) with the milk (2 tablespoons), ½ teaspoon kosher salt, and ¼ teaspoon black pepper."
     },
     {
       "id": 4,
-      "text": "Dip each eggplant slice in the egg mixture to coat all sides, then into the breadcrumb mixture to coat all sides"
+      "text": "In another shallow bowl, mix the panko breadcrumbs (1 cup) with the Italian seasoning (1 teaspoon), and the remaining ½ teaspoon kosher salt and ¼ teaspoon black pepper."
     },
     {
       "id": 5,
-      "text": "Then place the eggplant on the oiled baking sheets and repeat with remaining slices, fitting about 12 on each baking sheet"
+      "text": "Dip each eggplant slice in the egg mixture to coat all sides, then into the breadcrumb mixture to coat all sides."
     },
     {
       "id": 6,
-      "text": "Bake the eggplant at 400° F for 10 minutes"
+      "text": "Then place the eggplant on the oiled baking sheets and repeat with remaining slices, fitting about 12 on each baking sheet."
     },
     {
       "id": 7,
-      "text": "Flip and bake for another 8 minutes, until golden and crispy"
+      "text": "Bake the eggplant at 400°F for 10 minutes."
     },
     {
       "id": 8,
-      "text": "Spread 1/4 cup of the marinara sauce in the bottom of an 8×10 or 9×12 baking dish"
+      "text": "Flip and bake for another 8 minutes, until golden and crispy."
     },
     {
       "id": 9,
-      "text": "Layer 12 slices of the eggplant on the bottom in a 3×4 grid"
+      "text": "Spread 1/4 cup of the marinara sauce in the bottom of an 8×10 or 9×12 baking dish."
     },
     {
       "id": 10,
-      "text": "Top each slice with a generous spoonful of marinara sauce, followed by a slice of the fresh mozzarella"
+      "text": "Layer 12 slices of the eggplant on the bottom in a 3×4 grid."
     },
     {
       "id": 11,
-      "text": "Sprinkle 1/2 cup of the parmesan cheese on top"
+      "text": "Top each slice with a generous spoonful of marinara sauce, followed by a slice of the fresh mozzarella."
     },
     {
       "id": 12,
-      "text": "Repeat the layers – the rest of the eggplant, sauce, mozzarella, and parmesan cheese"
+      "text": "Sprinkle 1/2 cup of the parmesan cheese on top."
     },
     {
       "id": 13,
-      "text": "Bake at 400 degrees for 20-25 minutes, until the cheese is golden brown and the eggplant parmesan is nice and bubbly (If it's browning too quickly, you can tent it with foil)"
+      "text": "Repeat the layers – the rest of the eggplant, sauce, mozzarella, and parmesan cheese."
     },
     {
       "id": 14,
-      "text": "Allow the eggplant parmesan to cool in the pan for 5-10 minutes before serving for best results"
+      "text": "Bake at 400°F for 20-25 minutes, until the cheese is golden brown and the eggplant parmesan is nice and bubbly (If it's browning too quickly, you can tent it with foil)."
     },
     {
       "id": 15,
-      "text": "Serve with cooked pasta and more marinara sauce, with a garnish of fresh basil, if desired"
+      "text": "Allow the eggplant parmesan to cool in the pan for 5-10 minutes before serving for best results."
+    },
+    {
+      "id": 16,
+      "text": "Serve with cooked pasta and more marinara sauce, with a garnish of fresh basil, if desired."
     }
   ],
   "keywords": [

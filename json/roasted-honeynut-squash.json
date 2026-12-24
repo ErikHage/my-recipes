@@ -18,7 +18,7 @@
       "name": "Honeynut Squash",
       "quantity": {
         "kind": "",
-        "value": "3"
+        "value": 3
       },
       "notes": ""
     },
@@ -26,7 +26,7 @@
       "name": "Extra Virgin Olive Oil",
       "quantity": {
         "kind": "cups",
-        "value": "0.25"
+        "value": 0.25
       },
       "notes": ""
     },
@@ -34,7 +34,7 @@
       "name": "Apple Cider Vinegar",
       "quantity": {
         "kind": "tablespoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -42,7 +42,7 @@
       "name": "Maple Syrup",
       "quantity": {
         "kind": "tablespoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -50,7 +50,7 @@
       "name": "Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.25"
+        "value": 0.25
       },
       "notes": ""
     },
@@ -58,7 +58,7 @@
       "name": "Cinnamon",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.125"
+        "value": 0.125
       },
       "notes": ""
     },
@@ -66,7 +66,7 @@
       "name": "Thyme",
       "quantity": {
         "kind": "tablespoons",
-        "value": "1"
+        "value": 1
       },
       "notes": "fresh leaves"
     },
@@ -74,7 +74,7 @@
       "name": "Walnuts",
       "quantity": {
         "kind": "cups",
-        "value": "0.25"
+        "value": 0.25
       },
       "notes": "toasted, chopped"
     },
@@ -82,7 +82,7 @@
       "name": "Black Pepper",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": ""
     },
@@ -90,7 +90,7 @@
       "name": "Whipped Ricotta",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": ""
     },
@@ -98,46 +98,46 @@
       "name": "Parsley",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": "fresh, chopped, garnish"
     }
   ],
   "steps": [
     {
-      "id": 0,
+      "id": 1,
       "text": "Preheat the oven to 450°F and line a baking sheet with parchment paper."
     },
     {
-      "id": 1,
+      "id": 2,
       "text": "Use a large sharp knife to cut the squash in half lengthwise. Use a spoon to scoop out the seeds."
     },
     {
-      "id": 2,
+      "id": 3,
       "text": "In a small bowl, whisk together the olive oil, apple cider vinegar, maple syrup, salt, cinnamon, and several grinds of pepper."
     },
     {
-      "id": 3,
-      "text": "Place the squash on the baking sheet. Drizzle with half the oil mixture and sprinkle with the thyme leaves and more salt and pepper. "
-    },
-    {
       "id": 4,
-      "text": "Use your hands to rub the seasonings all over the squash, then place cut side down on the baking sheet."
+      "text": "Place the squash on the baking sheet. Drizzle with half the oil mixture and sprinkle with the thyme leaves and more salt and pepper."
     },
     {
       "id": 5,
-      "text": "Bake for 20 to 25 minutes, or until very soft and caramelized underneath."
+      "text": "Use your hands to rub the seasonings all over the squash, then place cut side down on the baking sheet."
     },
     {
       "id": 6,
-      "text": "Spread a layer of the whipped ricotta on a serving platter and arrange the honeynut squash on top. Drizzle with the remaining oil mixture and top with the walnuts."
+      "text": "Bake for 20 to 25 minutes, or until very soft and caramelized underneath."
     },
     {
       "id": 7,
-      "text": "(optional) Garnish with thyme, parsley, and red pepper flakes."
+      "text": "Spread a layer of the whipped ricotta on a serving platter and arrange the honeynut squash on top. Drizzle with the remaining oil mixture and top with the walnuts."
     },
     {
       "id": 8,
+      "text": "(optional) Garnish with thyme, parsley, and red pepper flakes."
+    },
+    {
+      "id": 9,
       "text": "Season to taste and serve."
     }
   ],

@@ -18,7 +18,7 @@
       "name": "Roma Tomato",
       "quantity": {
         "kind": "",
-        "value": "6"
+        "value": 6
       },
       "notes": "or any paste tomato, halved horizontally"
     },
@@ -26,7 +26,7 @@
       "name": "Bell Pepper",
       "quantity": {
         "kind": "large",
-        "value": "1"
+        "value": 1
       },
       "notes": "any color, seeded and quartered"
     },
@@ -34,7 +34,7 @@
       "name": "Poblano Pepper",
       "quantity": {
         "kind": "",
-        "value": "2"
+        "value": 2
       },
       "notes": "or other hot pepper, seeded and quartered"
     },
@@ -42,7 +42,7 @@
       "name": "Red Onion",
       "quantity": {
         "kind": "",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": "roughly chopped"
     },
@@ -50,7 +50,7 @@
       "name": "Garlic",
       "quantity": {
         "kind": "cloves",
-        "value": "4"
+        "value": 4
       },
       "notes": "peeled"
     },
@@ -58,7 +58,7 @@
       "name": "Lime",
       "quantity": {
         "kind": "",
-        "value": "1"
+        "value": 1
       },
       "notes": "juiced"
     },
@@ -66,7 +66,7 @@
       "name": "Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -74,7 +74,7 @@
       "name": "Cilantro",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": "fresh"
     },
@@ -82,7 +82,7 @@
       "name": "Olive Oil",
       "quantity": {
         "kind": "tablespoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -90,38 +90,38 @@
       "name": "Chili Powder",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": "optional"
     }
   ],
   "steps": [
     {
-      "id": 0,
+      "id": 1,
       "text": "Heat broiler to high and place rack in top position."
     },
     {
-      "id": 1,
+      "id": 2,
       "text": "Squeeze the tomato halves, reserving the juice and seeds."
     },
     {
-      "id": 2,
-      "text": "Set aside 2 of the tomatoes. Toss the remaining 4 tomatoes with the garlic, poblanos, bell pepper, and red onion in a large bowl with the tablespoon of oil. Spread in a shallow roasting pan or sheet pan with a lip. "
-    },
-    {
       "id": 3,
-      "text": "Broil for 20 minutes, stirring often for even browning."
+      "text": "Set aside 2 of the tomatoes. Toss the remaining 4 tomatoes with the garlic, poblanos, bell pepper, and red onion in a large bowl with the tablespoon of oil. Spread in a shallow roasting pan or sheet pan with a lip."
     },
     {
       "id": 4,
-      "text": "Move the roasted vegetables to the work bowl of a food processor and add the reserved tomatoes, lime juice, kosher salt, and chili powder."
+      "text": "Broil for 20 minutes, stirring often for even browning."
     },
     {
       "id": 5,
-      "text": "Pulse several times until mixture reaches salsa consistency. If mixture is too dry, add part or all of the reserved tomato juice. "
+      "text": "Move the roasted vegetables to the work bowl of a food processor and add the reserved tomatoes, lime juice, kosher salt, and chili powder."
     },
     {
       "id": 6,
+      "text": "Pulse several times until mixture reaches salsa consistency. If mixture is too dry, add part or all of the reserved tomato juice."
+    },
+    {
+      "id": 7,
       "text": "Stir in cilantro and refrigerate 2 hours before serving."
     }
   ],

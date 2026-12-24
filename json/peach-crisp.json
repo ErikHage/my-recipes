@@ -18,7 +18,7 @@
       "name": "Canned Peaches",
       "quantity": {
         "kind": "ounces",
-        "value": "58"
+        "value": 58
       },
       "notes": "sliced and drained (2 pints of home canned peaches is a good amount)"
     },
@@ -26,7 +26,7 @@
       "name": "Brown Sugar",
       "quantity": {
         "kind": "cups",
-        "value": "0.75"
+        "value": 0.75
       },
       "notes": "packed"
     },
@@ -34,7 +34,7 @@
       "name": "All-Purpose Flour",
       "quantity": {
         "kind": "cups",
-        "value": "0.75"
+        "value": 0.75
       },
       "notes": ""
     },
@@ -42,7 +42,7 @@
       "name": "Oats",
       "quantity": {
         "kind": "cups",
-        "value": "0.667"
+        "value": 0.67
       },
       "notes": "quick or old fashioned, texture changes"
     },
@@ -50,7 +50,7 @@
       "name": "Cinnamon",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1.5"
+        "value": 1.5
       },
       "notes": ""
     },
@@ -58,7 +58,7 @@
       "name": "Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": ""
     },
@@ -66,43 +66,43 @@
       "name": "Butter",
       "quantity": {
         "kind": "cups",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": "softened"
     }
   ],
   "steps": [
     {
-      "id": 0,
-      "text": "Preheat the oven to 350°F"
-    },
-    {
       "id": 1,
-      "text": "Spray a 9x9-inch baking pan with non-stick cooking spray"
+      "text": "Preheat the oven to 350°F."
     },
     {
       "id": 2,
-      "text": "Pour the drained peaches into the bottom of the pan in an even layer and set aside"
+      "text": "Spray a 9x9-inch baking pan with non-stick cooking spray."
     },
     {
       "id": 3,
-      "text": "In a medium bowl, mix together the brown sugar, flour, oats, cinnamon, and salt until combined"
+      "text": "Pour the drained peaches into the bottom of the pan in an even layer and set aside."
     },
     {
       "id": 4,
-      "text": "Then add the softened butter and work it into the mixture until just combined; be careful not to overmix"
+      "text": "In a medium bowl, mix together the brown sugar, flour, oats, cinnamon, and salt until combined."
     },
     {
       "id": 5,
-      "text": "Pour this mixture over the peaches in an even layer"
+      "text": "Then add the softened butter and work it into the mixture until just combined; be careful not to overmix."
     },
     {
       "id": 6,
-      "text": "Bake for 25 minutes or until the top turns golden brown"
+      "text": "Pour this mixture over the peaches in an even layer."
     },
     {
       "id": 7,
-      "text": "Remove from the oven, serve warm and enjoy"
+      "text": "Bake for 25 minutes or until the top turns golden brown."
+    },
+    {
+      "id": 8,
+      "text": "Remove from the oven, serve warm and enjoy."
     }
   ],
   "keywords": [

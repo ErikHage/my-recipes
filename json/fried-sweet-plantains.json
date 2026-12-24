@@ -18,7 +18,7 @@
       "name": "Sweet Plantain",
       "quantity": {
         "kind": "",
-        "value": "2"
+        "value": 2
       },
       "notes": "very ripe"
     },
@@ -26,7 +26,7 @@
       "name": "Vegetable Oil",
       "quantity": {
         "kind": "cups",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -34,26 +34,26 @@
       "name": "Salt",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": "optional"
     }
   ],
   "steps": [
     {
-      "id": 0,
+      "id": 1,
       "text": "In a frying pan, heat oil over medium heat."
     },
     {
-      "id": 1,
+      "id": 2,
       "text": "Peel plantains and cut into 1/2 inch thick slices. Add to the frying pan."
     },
     {
-      "id": 2,
+      "id": 3,
       "text": "Cook on each side until golden brown, about 2-3 minutes."
     },
     {
-      "id": 3,
+      "id": 4,
       "text": "Remove from the oil into a plate covered with a paper towel to remove excess grease. Sprinkle with a little salt, if desired."
     }
   ],

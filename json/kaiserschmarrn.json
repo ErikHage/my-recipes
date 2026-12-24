@@ -18,7 +18,7 @@
       "name": "Milk",
       "quantity": {
         "kind": "cups",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -26,7 +26,7 @@
       "name": "Egg",
       "quantity": {
         "kind": "large",
-        "value": "4"
+        "value": 4
       },
       "notes": ""
     },
@@ -34,7 +34,7 @@
       "name": "All-Purpose Flour",
       "quantity": {
         "kind": "cups",
-        "value": "1.25"
+        "value": 1.25
       },
       "notes": ""
     },
@@ -42,7 +42,7 @@
       "name": "Sugar",
       "quantity": {
         "kind": "tablespoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -50,7 +50,7 @@
       "name": "Butter",
       "quantity": {
         "kind": "tablespoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -58,39 +58,39 @@
       "name": "Powdered Sugar",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": ""
     }
   ],
   "steps": [
     {
-      "id": 0,
-      "text": "Beat milk and eggs together until well combined"
-    },
-    {
       "id": 1,
-      "text": "In a separate bowl, combine flour and sugar, then pour milk and eggs over dry ingredients and mix until combined"
+      "text": "Beat milk and eggs together until well combined."
     },
     {
       "id": 2,
-      "text": "Melt butter in skillet over medium-high heat"
+      "text": "In a separate bowl, combine flour and sugar, then pour milk and eggs over dry ingredients and mix until combined."
     },
     {
       "id": 3,
-      "text": "Add batter and cook undisturbed until bottom has begun to brown, about 4 minutes"
+      "text": "Melt butter in skillet over medium-high heat."
     },
     {
       "id": 4,
-      "text": "Using a spatula, scramble the pancake batter, then allow to settle and brown on the bottom again"
+      "text": "Add batter and cook undisturbed until bottom has begun to brown, about 4 minutes."
     },
     {
       "id": 5,
-      "text": "Repeat until batter is cooked into many slightly browned sections"
+      "text": "Using a spatula, scramble the pancake batter, then allow to settle and brown on the bottom again."
     },
     {
       "id": 6,
-      "text": "Serve sprinkled with powdered sugar alongside fruit preserve or compote"
+      "text": "Repeat until batter is cooked into many slightly browned sections."
+    },
+    {
+      "id": 7,
+      "text": "Serve sprinkled with powdered sugar alongside fruit preserve or compote."
     }
   ],
   "keywords": [

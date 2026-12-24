@@ -18,7 +18,7 @@
       "name": "Basil",
       "quantity": {
         "kind": "tablespoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -26,7 +26,7 @@
       "name": "Oregano",
       "quantity": {
         "kind": "tablespoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -34,7 +34,7 @@
       "name": "Rosemary",
       "quantity": {
         "kind": "tablespoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -42,7 +42,7 @@
       "name": "Marjoram",
       "quantity": {
         "kind": "tablespoons",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": ""
     },
@@ -50,14 +50,14 @@
       "name": "Thyme",
       "quantity": {
         "kind": "tablespoons",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": ""
     }
   ],
   "steps": [
     {
-      "id": 0,
+      "id": 1,
       "text": "In a small bowl combine basil, oregano, rosemary, marjoram, and thyme."
     }
   ],

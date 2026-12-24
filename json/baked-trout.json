@@ -18,7 +18,7 @@
       "name": "Trout Filet",
       "quantity": {
         "kind": "4 oz",
-        "value": "4"
+        "value": 4
       },
       "notes": "skin on"
     },
@@ -26,7 +26,7 @@
       "name": "Olive Oil",
       "quantity": {
         "kind": "tablespoons",
-        "value": "3"
+        "value": 3
       },
       "notes": ""
     },
@@ -34,7 +34,7 @@
       "name": "Lemon Juice",
       "quantity": {
         "kind": "teaspoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -42,7 +42,7 @@
       "name": "Garlic",
       "quantity": {
         "kind": "cloves",
-        "value": "2"
+        "value": 2
       },
       "notes": "minced"
     },
@@ -50,7 +50,7 @@
       "name": "Fresh Parsley",
       "quantity": {
         "kind": "teaspoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -58,7 +58,7 @@
       "name": "Fresh Dill",
       "quantity": {
         "kind": "teaspoons",
-        "value": "2"
+        "value": 2
       },
       "notes": ""
     },
@@ -66,7 +66,7 @@
       "name": "Paprika",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.5"
+        "value": 0.5
       },
       "notes": ""
     },
@@ -74,7 +74,7 @@
       "name": "Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.75"
+        "value": 0.75
       },
       "notes": ""
     },
@@ -82,7 +82,7 @@
       "name": "Black Pepper",
       "quantity": {
         "kind": "teaspoons",
-        "value": "0.25"
+        "value": 0.25
       },
       "notes": ""
     },
@@ -90,43 +90,43 @@
       "name": "Thin Lemon Slices",
       "quantity": {
         "kind": "",
-        "value": ""
+        "value": 0
       },
       "notes": "optional"
     }
   ],
   "steps": [
     {
-      "id": 0,
-      "text": "Preheat oven to 400°F"
-    },
-    {
       "id": 1,
-      "text": "Line baking sheet with foil or parchment paper"
+      "text": "Preheat oven to 400°F."
     },
     {
       "id": 2,
-      "text": "In a small bowl, whisk together olive oil, lemon juice, garlic, dill, parsley, and paprika"
+      "text": "Line baking sheet with foil or parchment paper."
     },
     {
       "id": 3,
-      "text": "Place the trout filets onto the baking sheet, use paper towels to pat the fish dry"
+      "text": "In a small bowl, whisk together olive oil, lemon juice, garlic, dill, parsley, and paprika."
     },
     {
       "id": 4,
-      "text": "Brush the olive oil mixture onto both sides of the trout, then season both sides with salt and pepper"
+      "text": "Place the trout filets onto the baking sheet, use paper towels to pat the fish dry."
     },
     {
       "id": 5,
-      "text": "Leave the fish skin side down for baking"
+      "text": "Brush the olive oil mixture onto both sides of the trout, then season both sides with salt and pepper."
     },
     {
       "id": 6,
-      "text": "If desired, place thin lemon slices on top of the fish"
+      "text": "Leave the fish skin side down for baking."
     },
     {
       "id": 7,
-      "text": "Bake 10-12 minutes, until the trout internal temperature reaches 140°F to 145°F"
+      "text": "If desired, place thin lemon slices on top of the fish."
+    },
+    {
+      "id": 8,
+      "text": "Bake 10-12 minutes, until the trout internal temperature reaches 140-145°F."
     }
   ],
   "keywords": [

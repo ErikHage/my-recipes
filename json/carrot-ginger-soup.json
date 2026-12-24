@@ -18,7 +18,7 @@
       "name": "Butter",
       "quantity": {
         "kind": "tablespoons",
-        "value": "3"
+        "value": 3
       },
       "notes": ""
     },
@@ -26,7 +26,7 @@
       "name": "Carrots",
       "quantity": {
         "kind": "pounds",
-        "value": "1.5"
+        "value": 1.5
       },
       "notes": "peeled and sliced thin"
     },
@@ -34,7 +34,7 @@
       "name": "White or Yellow Onion",
       "quantity": {
         "kind": "cups",
-        "value": "2"
+        "value": 2
       },
       "notes": "chopped"
     },
@@ -42,7 +42,7 @@
       "name": "Ginger",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": "minced"
     },
@@ -50,7 +50,7 @@
       "name": "Chicken Stock",
       "quantity": {
         "kind": "cups",
-        "value": "4"
+        "value": 4
       },
       "notes": "or 2 cups stock and 2 cups water (or veggie stock)"
     },
@@ -58,7 +58,7 @@
       "name": "Orange Skin",
       "quantity": {
         "kind": "large strips",
-        "value": "3"
+        "value": 3
       },
       "notes": ""
     },
@@ -66,7 +66,7 @@
       "name": "Salt",
       "quantity": {
         "kind": "teaspoons",
-        "value": "1"
+        "value": 1
       },
       "notes": ""
     },
@@ -74,43 +74,43 @@
       "name": "Fresh Herbs",
       "quantity": {
         "kind": "garnish",
-        "value": ""
+        "value": 0
       },
       "notes": "chives, parsley, dill, or fennel (chopped)"
     }
   ],
   "steps": [
     {
-      "id": 0,
-      "text": "In a saucepan over medium heat, melt the butter"
-    },
-    {
       "id": 1,
-      "text": "Add the carrots and onions, cook for 5-8 minutes, stirring occasionally (do not let onions or carrots brown)"
+      "text": "In a saucepan over medium heat, melt the butter."
     },
     {
       "id": 2,
-      "text": "Sprinkle salt over the pan as it cooks"
+      "text": "Add the carrots and onions, cook for 5-8 minutes, stirring occasionally (do not let onions or carrots brown)."
     },
     {
       "id": 3,
-      "text": "Add stock, [water,] ginger, and strips of orange skin, and simmer for 20 minutes, covered."
+      "text": "Sprinkle salt over the pan as it cooks."
     },
     {
       "id": 4,
-      "text": "Remove the orange skins (if left in, soup may be too bitter)"
+      "text": "Add stock, [water,] ginger, and strips of orange skin, and simmer for 20 minutes, covered."
     },
     {
       "id": 5,
-      "text": "Puree the soup using a stand or immersion blender until completely smooth"
+      "text": "Remove the orange skins (if left in, soup may be too bitter)."
     },
     {
       "id": 6,
-      "text": "Add more salt to taste"
+      "text": "Puree the soup using a stand or immersion blender until completely smooth."
     },
     {
       "id": 7,
-      "text": "Garnish with chopped herbs before serving"
+      "text": "Add more salt to taste."
+    },
+    {
+      "id": 8,
+      "text": "Garnish with chopped herbs before serving."
     }
   ],
   "keywords": [
