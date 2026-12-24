@@ -85,6 +85,14 @@
       },
       "name": "Butter",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "teaspoons",
+        "value": 2.5
+      },
+      "name": "Baking Powder",
+      "notes": ""
     }
   ],
   "steps": [

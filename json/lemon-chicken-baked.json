@@ -88,11 +88,11 @@
     },
     {
       "quantity": {
-        "kind": "",
-        "value": 0
+        "kind": "teaspoons",
+        "value": 1
       },
       "name": "Salt",
-      "notes": ""
+      "notes": "plus more to taste"
     },
     {
       "quantity": {

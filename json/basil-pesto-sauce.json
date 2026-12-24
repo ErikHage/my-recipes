@@ -69,6 +69,14 @@
       },
       "name": "Heavy Cream",
       "notes": "optional"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Pepper",
+      "notes": "to taste"
     }
   ],
   "steps": [

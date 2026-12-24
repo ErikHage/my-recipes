@@ -53,6 +53,14 @@
       },
       "name": "Bread",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 5
+      },
+      "name": "Water",
+      "notes": ""
     }
   ],
   "steps": [

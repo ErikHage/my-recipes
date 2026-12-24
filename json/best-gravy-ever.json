@@ -45,6 +45,30 @@
       },
       "name": "Fresh Herbs",
       "notes": "parsley, oregano, etc."
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Turkey Drippings",
+      "notes": "from the roasting pan"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Salt",
+      "notes": "to taste"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Pepper",
+      "notes": "to taste"
     }
   ],
   "steps": [

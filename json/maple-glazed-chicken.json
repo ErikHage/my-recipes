@@ -77,6 +77,14 @@
       },
       "name": "Apple",
       "notes": "one red, one green"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Oil",
+      "notes": "for frying"
     }
   ],
   "steps": [

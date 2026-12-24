@@ -77,6 +77,14 @@
       },
       "name": "Black Pepper",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Chicken",
+      "notes": "any cut"
     }
   ],
   "steps": [

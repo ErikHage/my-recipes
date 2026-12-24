@@ -77,6 +77,14 @@
       },
       "name": "Bananas",
       "notes": "ripe"
+    },
+    {
+      "quantity": {
+        "kind": "pinches",
+        "value": 1
+      },
+      "name": "Salt",
+      "notes": "for the meringue"
     }
   ],
   "steps": [

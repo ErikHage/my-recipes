@@ -85,6 +85,14 @@
       },
       "name": "Coarse Sea Salt",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.75
+      },
+      "name": "Warm Water",
+      "notes": ""
     }
   ],
   "steps": [

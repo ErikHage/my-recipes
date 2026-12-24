@@ -93,6 +93,14 @@
       },
       "name": "Honey",
       "notes": "for drizzling"
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.25
+      },
+      "name": "Cold Water",
+      "notes": ""
     }
   ],
   "steps": [

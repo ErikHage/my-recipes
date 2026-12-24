@@ -74,7 +74,7 @@
       "name": "Molasses",
       "quantity": {
         "kind": "cups",
-        "value": 0
+        "value": 0.25
       },
       "notes": ""
     },
@@ -117,6 +117,14 @@
         "value": 0.25
       },
       "notes": ""
+    },
+    {
+      "name": "Oil",
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "notes": "for cooking"
     }
   ],
   "steps": [

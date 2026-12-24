@@ -125,6 +125,14 @@
       },
       "name": "Black Pepper",
       "notes": "grinder"
+    },
+    {
+      "quantity": {
+        "kind": "cups",
+        "value": 0.25
+      },
+      "name": "Water",
+      "notes": ""
     }
   ],
   "steps": [

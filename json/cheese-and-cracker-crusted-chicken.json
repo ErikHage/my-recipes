@@ -61,6 +61,22 @@
       },
       "name": "Flour",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Pepper",
+      "notes": "to taste"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Canola Oil",
+      "notes": "for frying"
     }
   ],
   "steps": [

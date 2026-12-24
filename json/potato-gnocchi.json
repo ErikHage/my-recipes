@@ -36,7 +36,7 @@
         "value": 2
       },
       "name": "All-Purpose Flour",
-      "notes": ""
+      "notes": "for the work surface"
     },
     {
       "quantity": {
@@ -61,14 +61,6 @@
       },
       "name": "Ground Nutmeg",
       "notes": "generous pinch"
-    },
-    {
-      "quantity": {
-        "kind": "cups",
-        "value": 0.5
-      },
-      "name": "Heavy Cream",
-      "notes": ""
     },
     {
       "quantity": {

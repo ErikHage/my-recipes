@@ -69,6 +69,22 @@
       },
       "name": "Maple Syrup",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Salt",
+      "notes": "to taste"
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Pepper",
+      "notes": "to taste"
     }
   ],
   "steps": [

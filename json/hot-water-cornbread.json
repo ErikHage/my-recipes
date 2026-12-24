@@ -45,6 +45,14 @@
       },
       "name": "Boiling Water",
       "notes": ""
+    },
+    {
+      "quantity": {
+        "kind": "",
+        "value": 0
+      },
+      "name": "Oil",
+      "notes": "for frying"
     }
   ],
   "steps": [

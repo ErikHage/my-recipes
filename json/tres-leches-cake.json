@@ -101,6 +101,14 @@
         "value": 2
       },
       "notes": ""
+    },
+    {
+      "name": "All-Purpose Flour",
+      "quantity": {
+        "kind": "tablespoons",
+        "value": 2
+      },
+      "notes": "for the pan"
     }
   ],
   "steps": [
