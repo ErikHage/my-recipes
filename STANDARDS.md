@@ -12,8 +12,8 @@ its rule comes from here.
 - **Name:** the recipe name in lowercase kebab case, e.g. `leftover-turkey-pot-pie.json`. The
   service builds the display name from the filename, so the two should match.
 - **Format:** two-space indented JSON.
-- **Top-level keys, in this order:** `recipeId`, `recipeName`, `prep`, `cook`, `yield`,
-  `ingredients`, `steps`, `keywords`, `nutrition`.
+- **Top-level keys, in this order:** `recipeId`, `recipeName`, `source`, `prep`, `cook`, `yield`,
+  `ingredients`, `steps`, `keywords`, `nutrition`. Only `source` is optional.
 
 ## Fields
 
@@ -24,6 +24,15 @@ A new random (version 4) UUID, in lowercase. No two recipes share an id.
 ### `recipeName`
 
 Title case, e.g. `Caramelized Sweet Potatoes`.
+
+### `source`
+
+Optional. Where the recipe came from: `{ "name": <text>, "url": <web address> }`, e.g.
+`{ "name": "Good Eats", "url": "https://example.com/turkey" }` or `{ "name": "Grandma" }`.
+
+- **`name`:** the website, book or person, as it should be shown.
+- **`url`:** optional, and starts with `http://` or `https://`.
+- **Leave out `source`, or `url`, when there is none.** Don't write `""` or `null`.
 
 ### `prep` and `cook`
 
