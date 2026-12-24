@@ -67,6 +67,19 @@ Each ingredient is `{ "name", "quantity": { "kind", "value" }, "notes" }`.
 - **Times and ranges are written like `15-20 minutes`**, lowest first.
 - **Refer only to ingredients in the list.** If a step mentions optional ingredients, the list
   has them, with `"optional"` in their notes.
+- **Give an ingredient's amount where a step first uses it**, so a step makes sense without the
+  list: `Add the {{0.5 cups}} brown sugar.` Later mentions of the same ingredient have no amount.
+- **Write an amount that grows with the recipe as a marker**, `{{<value> <kind>}}`. recipes-service
+  scales it and shows it as a cook writes it (`1/2 cup`).
+  - The value is a number more than 0, e.g. `0.5`, not `1/2`. Write thirds as `0.33` or `0.67`.
+  - The kind is spelled as in the ingredient list: `{{1 cups}}`, `{{2 large}}`. A plain count has
+    none: `{{4}}`. For a count that can be 1, put the plural noun in the marker, so that it reads right at
+    every scale: `{{1 eggs}}` shows as `1 egg`, then `2 eggs`.
+  - One space goes between them, and none inside the braces.
+- **Split an ingredient by giving each step its own amount**, e.g. `{{3 tablespoons}} of the butter`,
+  then `the remaining {{1 tablespoons}} butter`.
+- **Write an amount that does not grow with plain text**, e.g. `1 tablespoon at a time`.
+- **An ingredient with no amount** (value `0`) has none in the steps either: `salt to taste`.
 
 ### `keywords`
 
@@ -97,8 +110,5 @@ A list of lowercase words or short phrases for search, usually 2 to 5, e.g. `swe
 Some older recipes were written before these rules and haven't been brought up to them yet.
 Copy these rules, not an existing file:
 
-- Some quantity values are strings (`"2"`).
-- Some steps are numbered from 0.
-- Some temperatures are written as `350 F` or `350 degrees F`.
 - Some serving size types are capitalised or empty (`Tablespoon`, `""`).
 - A few kinds have a size in them (`4 oz`, `15 oz cans`).
