@@ -66,11 +66,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Pour water into a container twice as big as the volume of water."
+      "text": "Pour the {{1 gallons}} water into a container twice as big as the volume of water."
     },
     {
       "id": 2,
-      "text": "Pour in salt, sugar, soy, and olive oil. Stir until dissolved and allow to cool to room temperature."
+      "text": "Pour in the {{0.75 cups}} salt, {{0.67 cups}} sugar, {{0.75 cups}} soy sauce, and {{0.25 cups}} olive oil. Stir until dissolved and allow to cool to room temperature."
     },
     {
       "id": 3,

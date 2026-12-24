@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a small bowl, add butter and stir until smooth."
+      "text": "In a small bowl, add the {{0.5 cups}} butter and stir until smooth."
     },
     {
       "id": 2,
-      "text": "Add cinnamon sugar, sugar, and salt, stir until combined."
+      "text": "Add the {{1 teaspoons}} cinnamon sugar, {{2 tablespoons}} sugar, and {{1 pinches}} salt, stir until combined."
     },
     {
       "id": 3,
@@ -70,7 +70,7 @@
     },
     {
       "id": 4,
-      "text": "Brush peaches with butter and grill until golden brown and just cooked through."
+      "text": "Brush the {{4}} peaches with butter and grill until golden brown and just cooked through."
     },
     {
       "id": 5,

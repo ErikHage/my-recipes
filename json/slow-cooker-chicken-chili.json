@@ -122,19 +122,19 @@
   "steps": [
     {
       "id": 1,
-      "text": "Quick soak beans (instructions on bag)."
+      "text": "Quick soak the {{2 cups}} beans (instructions on bag)."
     },
     {
       "id": 2,
-      "text": "Chop chicken into bite sized pieces."
+      "text": "Chop the {{1 pounds}} chicken into bite sized pieces."
     },
     {
       "id": 3,
-      "text": "Chop onion into small pieces."
+      "text": "Chop {{0.5 large onions}} into small pieces."
     },
     {
       "id": 4,
-      "text": "Saute chicken and olive oil over medium heat for a few minutes."
+      "text": "Saute chicken and the {{1 tablespoons}} olive oil over medium heat for a few minutes."
     },
     {
       "id": 5,
@@ -146,7 +146,7 @@
     },
     {
       "id": 7,
-      "text": "Add all spices and stir until coated."
+      "text": "Add the {{1 tablespoons}} garlic powder, {{2 teaspoons}} cumin, {{1 teaspoons}} oregano, {{0.5 teaspoons}} black pepper, and {{1 teaspoons}} cayenne pepper and stir until coated."
     },
     {
       "id": 8,
@@ -154,7 +154,7 @@
     },
     {
       "id": 9,
-      "text": "Add chicken broth and chilis, stir to combine."
+      "text": "Add the {{4 cups}} chicken broth and {{7 ounces}} chilis, stir to combine."
     },
     {
       "id": 10,
@@ -162,7 +162,7 @@
     },
     {
       "id": 11,
-      "text": "When done add sour cream and milk, stir until blended."
+      "text": "When done add the {{1 cups}} sour cream and {{0.5 cups}} milk, stir until blended."
     }
   ],
   "keywords": [

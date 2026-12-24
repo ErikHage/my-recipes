@@ -106,7 +106,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Put halved peaches in pan with 4 Tbsp sugar, cinnamon, zest, juice."
+      "text": "Put the {{6}} halved peaches in pan with {{4 tablespoons}} of the sugar, {{1 cinnamon sticks}}, and the zest and juice of {{1 oranges}}."
     },
     {
       "id": 2,
@@ -114,11 +114,11 @@
     },
     {
       "id": 3,
-      "text": "Melt 2 Tbsp of the butter in a thick-bottomed pan, add vanilla, and cook 1 min on low heat."
+      "text": "Melt {{2 tablespoons}} of the butter in a thick-bottomed pan, add the {{2}} vanilla pods, and cook 1 min on low heat."
     },
     {
       "id": 4,
-      "text": "Add rice and 2 Tbsp sugar, turn up heat to medium, add wine."
+      "text": "Add the {{1.5 cups}} rice and remaining {{2 tablespoons}} sugar, turn up heat to medium, add the {{8 fluid ounces}} wine."
     },
     {
       "id": 5,
@@ -126,7 +126,7 @@
     },
     {
       "id": 6,
-      "text": "Add milk little by little, keeping on a slow but constant simmer for 16-18 min, stirring very often."
+      "text": "Add the {{4.25 cups}} milk little by little, keeping on a slow but constant simmer for 16-18 min, stirring very often."
     },
     {
       "id": 7,
@@ -134,11 +134,11 @@
     },
     {
       "id": 8,
-      "text": "Remove from heat, add grated white chocolate, 1 Tbsp butter, stir, leave covered for a few min."
+      "text": "Remove from heat, add the {{0.5 cups}} grated white chocolate and remaining {{1 tablespoons}} butter, stir, leave covered for a few min."
     },
     {
       "id": 9,
-      "text": "Serve on plate, dusted with dark chocolate, place peaches on plate."
+      "text": "Serve on plate, dusted with the {{0.5 cups}} dark chocolate, place peaches on plate."
     },
     {
       "id": 10,

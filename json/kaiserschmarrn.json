@@ -66,15 +66,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Beat milk and eggs together until well combined."
+      "text": "Beat the {{1 cups}} milk and {{4 large}} eggs together until well combined."
     },
     {
       "id": 2,
-      "text": "In a separate bowl, combine flour and sugar, then pour milk and eggs over dry ingredients and mix until combined."
+      "text": "In a separate bowl, combine the {{1.25 cups}} flour and {{1 tablespoons}} sugar, then pour milk and eggs over dry ingredients and mix until combined."
     },
     {
       "id": 3,
-      "text": "Melt butter in skillet over medium-high heat."
+      "text": "Melt the {{2 tablespoons}} butter in skillet over medium-high heat."
     },
     {
       "id": 4,

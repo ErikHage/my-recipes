@@ -28,7 +28,7 @@
         "value": 5
       },
       "name": "Chicken Stock",
-      "notes": "divided 4,1"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -82,11 +82,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Cook rice with 4 cups of the chicken stock."
+      "text": "Cook the {{0.5 cups}} rice with {{4 cups}} of the chicken stock."
     },
     {
       "id": 2,
-      "text": "When rice is finished, add remaining chicken stock, Parmesan cheese, wine, butter, salt, pepper."
+      "text": "When rice is finished, add the remaining {{1 cups}} chicken stock, {{1 cups}} Parmesan cheese, {{0.5 cups}} wine, {{3 tablespoons}} butter, {{2 teaspoons}} salt, and {{1 teaspoons}} pepper."
     },
     {
       "id": 3,
@@ -94,7 +94,7 @@
     },
     {
       "id": 4,
-      "text": "Add peas and stir until heated through."
+      "text": "Add the {{1 cups}} peas and stir until heated through."
     }
   ],
   "keywords": [

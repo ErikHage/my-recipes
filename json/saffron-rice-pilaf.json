@@ -84,7 +84,7 @@
         "value": 2
       },
       "name": "Saffron Threads",
-      "notes": "divided, 1 and 1"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -154,15 +154,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Wash rice thoroughly, and soak it for at least 30 minutes."
+      "text": "Wash the {{1 cups}} rice thoroughly, and soak it for at least 30 minutes."
     },
     {
       "id": 2,
-      "text": "In a large pot, add the vegetable oil. Sauté onion, cranberries, raisins, orange zest, and pistachios for 10 minutes on low heat."
+      "text": "In a large pot, add the {{1 tablespoons}} vegetable oil. Sauté {{1 small onions}} and the {{2 tablespoons}} cranberries, {{4 tablespoons}} raisins, orange zest, and {{2 tablespoons}} pistachios for 10 minutes on low heat."
     },
     {
       "id": 3,
-      "text": "Add chicken, 7 spice mixture, turmeric, 1 tsp of the saffron, and salt and sauté for 5 minutes."
+      "text": "Add the {{1.5 pounds}} chicken, {{1 tablespoons}} 7 spice mixture, {{1 teaspoons}} turmeric, {{1 teaspoons}} of the saffron, and {{0.5 teaspoons}} salt and sauté for 5 minutes."
     },
     {
       "id": 4,
@@ -170,7 +170,7 @@
     },
     {
       "id": 5,
-      "text": "Add chicken broth and cover pot with tight lid."
+      "text": "Add the {{1.5 cups}} chicken broth and cover pot with tight lid."
     },
     {
       "id": 6,
@@ -178,15 +178,15 @@
     },
     {
       "id": 7,
-      "text": "Before rice is completely done (around 25 minute mark) add remaining saffron."
+      "text": "Before rice is completely done (around 25 minute mark) add the remaining {{1 teaspoons}} saffron."
     },
     {
       "id": 8,
-      "text": "In a small pan, add the butter or Ghee and heat on low/medium-low."
+      "text": "In a small pan, add the {{1 tablespoons}} butter or Ghee and heat on low/medium-low."
     },
     {
       "id": 9,
-      "text": "When the butter is hot, add the almonds, pine nuts, and cashews, and toast them until they are golden brown."
+      "text": "When the butter is hot, add the {{1 tablespoons}} almonds, {{1 tablespoons}} pine nuts, and {{1 tablespoons}} cashews, and toast them until they are golden brown."
     },
     {
       "id": 10,

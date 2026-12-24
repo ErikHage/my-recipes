@@ -50,15 +50,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Beat cream cheese, Jell-o mix, and 10 oz of the Cool Whip together in an electric mixer at medium speed until smooth."
+      "text": "Beat the {{8 ounces}} cream cheese, {{1 packages}} Jell-o mix, and {{10 ounces}} of the Cool Whip together in an electric mixer at medium speed until smooth."
     },
     {
       "id": 2,
-      "text": "Spoon mixture into pie crust."
+      "text": "Spoon mixture into {{1 pie crusts}}."
     },
     {
       "id": 3,
-      "text": "Top with remaining Coolwhip."
+      "text": "Top with the remaining {{6 ounces}} Coolwhip."
     },
     {
       "id": 4,

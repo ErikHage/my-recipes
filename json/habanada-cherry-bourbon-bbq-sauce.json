@@ -130,7 +130,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Add the habanadas, onion, garlic, and cherries to a saucepan with a small amount of oil."
+      "text": "Add the {{8 ounces}} habanadas, {{0.5 medium onions}}, {{3 garlic cloves}}, and {{1 cups}} cherries to a saucepan with a small amount of oil."
     },
     {
       "id": 2,
@@ -138,7 +138,7 @@
     },
     {
       "id": 3,
-      "text": "Add the tomato sauce, ⅓ cup apple cider vinegar, brown sugar, molasses, Worcestershire sauce, smoked paprika, black pepper, and salt."
+      "text": "Add the {{1 cups}} tomato sauce, {{0.33 cups}} apple cider vinegar, {{0.33 cups}} brown sugar, {{0.25 cups}} molasses, {{2 tablespoons}} Worcestershire sauce, {{1 teaspoons}} smoked paprika, {{0.5 teaspoons}} black pepper, and {{1 teaspoons}} salt."
     },
     {
       "id": 4,
@@ -158,7 +158,7 @@
     },
     {
       "id": 8,
-      "text": "Add ¼ cup bourbon to the sauce."
+      "text": "Add the {{0.25 cups}} bourbon to the sauce."
     },
     {
       "id": 9,

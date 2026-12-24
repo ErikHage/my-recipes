@@ -82,15 +82,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Sift together flour, baking powder, and salt, set aside."
+      "text": "Sift together the {{3 cups}} flour, {{0.75 teaspoons}} baking powder, and {{0.25 teaspoons}} salt, set aside."
     },
     {
       "id": 2,
-      "text": "Beat butter and sugar in electric mixer until light in color."
+      "text": "Beat the {{1 cups}} butter and {{1 cups}} sugar in electric mixer until light in color."
     },
     {
       "id": 3,
-      "text": "Add egg and milk and beat to combine."
+      "text": "Add {{1 eggs}} and the {{1 tablespoons}} milk and beat to combine."
     },
     {
       "id": 4,

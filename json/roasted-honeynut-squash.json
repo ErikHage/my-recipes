@@ -110,15 +110,15 @@
     },
     {
       "id": 2,
-      "text": "Use a large sharp knife to cut the squash in half lengthwise. Use a spoon to scoop out the seeds."
+      "text": "Use a large sharp knife to cut the {{3}} squash in half lengthwise. Use a spoon to scoop out the seeds."
     },
     {
       "id": 3,
-      "text": "In a small bowl, whisk together the olive oil, apple cider vinegar, maple syrup, salt, cinnamon, and several grinds of pepper."
+      "text": "In a small bowl, whisk together the {{0.25 cups}} olive oil, {{2 tablespoons}} apple cider vinegar, {{1 tablespoons}} maple syrup, {{0.25 teaspoons}} salt, {{0.125 teaspoons}} cinnamon, and several grinds of pepper."
     },
     {
       "id": 4,
-      "text": "Place the squash on the baking sheet. Drizzle with half the oil mixture and sprinkle with the thyme leaves and more salt and pepper."
+      "text": "Place the squash on the baking sheet. Drizzle with half the oil mixture and sprinkle with the {{1 tablespoons}} thyme leaves and more salt and pepper."
     },
     {
       "id": 5,
@@ -130,7 +130,7 @@
     },
     {
       "id": 7,
-      "text": "Spread a layer of the whipped ricotta on a serving platter and arrange the honeynut squash on top. Drizzle with the remaining oil mixture and top with the walnuts."
+      "text": "Spread a layer of the whipped ricotta on a serving platter and arrange the honeynut squash on top. Drizzle with the remaining oil mixture and top with the {{0.25 cups}} walnuts."
     },
     {
       "id": 8,

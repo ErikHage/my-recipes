@@ -20,7 +20,7 @@
         "value": 0.5
       },
       "name": "Unsalted Butter",
-      "notes": "divided 4 Tablespoon cubed, 4 Tablespoon melted and cooled"
+      "notes": "divided, half cubed, half melted and cooled"
     },
     {
       "quantity": {
@@ -28,7 +28,7 @@
         "value": 11.5
       },
       "name": "Toasted Pecans",
-      "notes": "divided 3.5, 2, 6 (6 chopped coarsely)"
+      "notes": "divided, some chopped coarsely"
     },
     {
       "quantity": {
@@ -44,7 +44,7 @@
         "value": 0.75
       },
       "name": "Salt",
-      "notes": "divided 0.5, 0.25"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -60,7 +60,7 @@
         "value": 3
       },
       "name": "Bourbon",
-      "notes": "divided 1, 2 chilled (optional, replaces 2 Tablespoons of ice water)"
+      "notes": "divided, part chilled (optional, can replace half of the ice water)"
     },
     {
       "quantity": {
@@ -98,11 +98,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Chill 4 Tbsp of the butter in the freezer for 15 minutes, then cube it."
+      "text": "Chill {{4 tablespoons}} of the butter in the freezer for 15 minutes, then cube it."
     },
     {
       "id": 2,
-      "text": "Put 3.5 oz of the toasted pecans in the food processor and pulse 5-6 times."
+      "text": "Put {{3.5 ounces}} of the toasted pecans in the food processor and pulse 5-6 times."
     },
     {
       "id": 3,
@@ -110,11 +110,11 @@
     },
     {
       "id": 4,
-      "text": "Add the flour and 1/2 tsp of the salt to the processor, then pulse 4-5 times."
+      "text": "Add the {{6 ounces}} flour and {{0.5 teaspoons}} of the salt to the processor, then pulse 4-5 times."
     },
     {
       "id": 5,
-      "text": "Finally add the water (and bourbon), and pulse 5-6 times or until mixture holds together like dough."
+      "text": "Finally add the {{4 tablespoons}} ice water (or {{2 tablespoons}} ice water and {{2 tablespoons}} of the bourbon, chilled), and pulse 5-6 times or until mixture holds together like dough."
     },
     {
       "id": 6,
@@ -126,7 +126,7 @@
     },
     {
       "id": 8,
-      "text": "In a large bowl whisk together the eggs, sugar, corn syrup, melted butter, vanilla, (bourbon), and remaining salt, then set aside."
+      "text": "In a large bowl whisk together the {{3 large}} eggs, {{3.5 ounces}} sugar, {{6 fluid ounces}} corn syrup, remaining {{4 tablespoons}} melted butter, {{1 teaspoons}} vanilla, {{1 tablespoons}} bourbon (optional), and remaining {{0.25 teaspoons}} salt, then set aside."
     },
     {
       "id": 9,
@@ -138,7 +138,7 @@
     },
     {
       "id": 11,
-      "text": "Sprinkle the 6 oz of chopped pecans into the pan, then pour the filling on top."
+      "text": "Sprinkle the {{6 ounces}} of chopped pecans into the pan, then pour the filling on top."
     },
     {
       "id": 12,
@@ -146,7 +146,7 @@
     },
     {
       "id": 13,
-      "text": "Remove from oven and place remaining 2 oz of pecans on top of pie."
+      "text": "Remove from oven and place the remaining {{2 ounces}} of pecans on top of pie."
     },
     {
       "id": 14,

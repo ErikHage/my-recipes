@@ -68,7 +68,7 @@
         "value": 1.25
       },
       "name": "Flour",
-      "notes": "divided, 1, 0.25"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -106,11 +106,11 @@
     },
     {
       "id": 3,
-      "text": "Melt together butter, chocolate chips, and unsweetened chocolate in a double boiler."
+      "text": "Melt together the {{1 pounds}} butter, {{1 pounds}} chocolate chips, and {{6 ounces}} unsweetened chocolate in a double boiler."
     },
     {
       "id": 4,
-      "text": "In a mixing bowl, stir together eggs, vanilla, and sugar."
+      "text": "In a mixing bowl, stir together the {{6}} eggs, {{2 tablespoons}} vanilla, and {{2.25 cups}} sugar."
     },
     {
       "id": 5,
@@ -118,11 +118,11 @@
     },
     {
       "id": 6,
-      "text": "Mix together 1 cup flour, baking powder, and salt in a separate bowl, then add to chocolate mixture."
+      "text": "Mix together {{1 cups}} of the flour, the {{1 tablespoons}} baking powder, and {{1 teaspoons}} salt in a separate bowl, then add to chocolate mixture."
     },
     {
       "id": 7,
-      "text": "Toss 1/4 cup flour with walnuts, coating them. Add walnuts to batter."
+      "text": "Toss the remaining {{0.25 cups}} flour with the {{3 cups}} walnuts, coating them. Add walnuts to batter."
     },
     {
       "id": 8,

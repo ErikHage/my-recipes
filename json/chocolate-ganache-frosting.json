@@ -34,11 +34,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Place the chopped chocolate into the bowl of a food processor."
+      "text": "Place the {{16 ounces}} chopped chocolate into the bowl of a food processor."
     },
     {
       "id": 2,
-      "text": "Heat the heavy cream in a quart-sized, microwavable container and microwave for 3 to 4 minutes on high, or until it just begins to simmer; be careful not to allow cream to boil over."
+      "text": "Heat the {{16 fluid ounces}} heavy cream in a quart-sized, microwavable container and microwave for 3 to 4 minutes on high, or until it just begins to simmer; be careful not to allow cream to boil over."
     },
     {
       "id": 3,

@@ -90,7 +90,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all ingredients in a plastic bag."
+      "text": "Combine the {{0.5 cups}} canola oil, {{1 tablespoons}} garlic powder, {{1 tablespoons}} thyme, {{1 tablespoons}} lemon juice, {{1 tablespoons}} onion powder, {{0.5 tablespoons}} cayenne pepper, {{1 teaspoons}} salt, and {{1 teaspoons}} black pepper in a plastic bag."
     },
     {
       "id": 2,

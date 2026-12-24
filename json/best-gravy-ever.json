@@ -78,7 +78,7 @@
     },
     {
       "id": 2,
-      "text": "Add the chicken stock and red wine, whisking to combine, and scraping the bottom of the pan until the bits have come loose."
+      "text": "Add the {{24 fluid ounces}} chicken stock and {{8 fluid ounces}} red wine, whisking to combine, and scraping the bottom of the pan until the bits have come loose."
     },
     {
       "id": 3,
@@ -94,7 +94,7 @@
     },
     {
       "id": 6,
-      "text": "Add the flour and whisk to combine."
+      "text": "Add the {{0.33 cups}} flour and whisk to combine."
     },
     {
       "id": 7,
@@ -106,7 +106,7 @@
     },
     {
       "id": 9,
-      "text": "Add herbs and whisk to combine. Season with salt and pepper."
+      "text": "Add the {{1 tablespoons}} herbs and whisk to combine. Season with salt and pepper."
     }
   ],
   "keywords": [

@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all ingredients except alcohol in saucepan and cook until berries are soft, about 10 minutes."
+      "text": "Combine the {{2 pints}} strawberries, {{0.5 cups}} sugar, {{1 cups}} water, and {{1 teaspoons}} lemon zest in saucepan and cook until berries are soft, about 10 minutes."
     },
     {
       "id": 2,
-      "text": "Stir in kirschwasser or brandy and cook another 1 minute."
+      "text": "Stir in the {{2 tablespoons}} kirschwasser or brandy and cook another 1 minute."
     },
     {
       "id": 3,

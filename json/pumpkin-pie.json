@@ -28,7 +28,7 @@
         "value": 1
       },
       "name": "Dark Brown Sugar",
-      "notes": "divided 1 Tablespoon, 3/4 cups"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -102,11 +102,11 @@
     },
     {
       "id": 2,
-      "text": "Combine gingersnaps, 1 Tbsp brown sugar, and ginger in a food processor."
+      "text": "Combine the {{6 ounces}} gingersnaps, {{1 tablespoons}} of the brown sugar, and the {{1 teaspoons}} ginger in a food processor."
     },
     {
       "id": 3,
-      "text": "Process to fine crumbs. Drizzle butter into mix, pulse 8-10 times."
+      "text": "Process to fine crumbs. Drizzle the {{4 ounces}} butter into mix, pulse 8-10 times."
     },
     {
       "id": 4,
@@ -114,15 +114,15 @@
     },
     {
       "id": 5,
-      "text": "Bring puree to a simmer over medium heat in a 2 quart saucepan. Cook, stirring occasionally, until slightly thickened (2-3 minutes)."
+      "text": "Bring the {{16 ounces}} puree to a simmer over medium heat in a 2 quart saucepan. Cook, stirring occasionally, until slightly thickened (2-3 minutes)."
     },
     {
       "id": 6,
-      "text": "Add the half and half, nutmeg, and salt. Stir and return to a simmer. Remove from heat and cool for 10 minutes."
+      "text": "Add the {{1 cups}} half and half, {{0.5 teaspoons}} nutmeg, and {{0.5 teaspoons}} salt. Stir and return to a simmer. Remove from heat and cool for 10 minutes."
     },
     {
       "id": 7,
-      "text": "In a large bowl, whisk 3/4 cups of brown sugar, eggs, and yolk until smooth. Add pumpkin mixture and whisk until thoroughly combined."
+      "text": "In a large bowl, whisk {{0.75 cups}} of the brown sugar, the {{2}} eggs, and {{1 egg yolks}} until smooth. Add pumpkin mixture and whisk until thoroughly combined."
     },
     {
       "id": 8,

@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all but rum and cook until pineapple is tender and liquid is thick, about 15 minutes."
+      "text": "Combine the {{3 cups}} pineapple, {{0.25 cups}} sugar, {{1 cups}} water, and {{1 teaspoons}} orange zest and cook until pineapple is tender and liquid is thick, about 15 minutes."
     },
     {
       "id": 2,
-      "text": "Stir in rum, cook 1 additional minute."
+      "text": "Stir in the {{2 tablespoons}} rum, cook 1 additional minute."
     },
     {
       "id": 3,

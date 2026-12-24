@@ -82,7 +82,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all ingredients."
+      "text": "Combine the {{2.5 tablespoons}} paprika, {{2 tablespoons}} salt, {{2 tablespoons}} garlic powder, {{1 tablespoons}} black pepper, {{1 tablespoons}} onion powder, {{1 tablespoons}} cayenne pepper, {{1 tablespoons}} oregano, and {{1 tablespoons}} thyme."
     },
     {
       "id": 2,

@@ -58,7 +58,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a small bowl combine basil, oregano, rosemary, marjoram, and thyme."
+      "text": "In a small bowl combine the {{2 tablespoons}} basil, {{2 tablespoons}} oregano, {{1 tablespoons}} rosemary, {{0.5 tablespoons}} marjoram, and {{0.5 tablespoons}} thyme."
     }
   ],
   "keywords": [

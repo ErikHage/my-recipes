@@ -98,27 +98,27 @@
   "steps": [
     {
       "id": 1,
-      "text": "Heat oil in a large pan/wok on medium-high heat."
+      "text": "Heat the {{1 tablespoons}} oil in a large pan/wok on medium-high heat."
     },
     {
       "id": 2,
-      "text": "Scramble the eggs in the pan."
+      "text": "Scramble the {{2}} eggs in the pan."
     },
     {
       "id": 3,
-      "text": "Add the rice to the pan, stir to combine evenly."
+      "text": "Add the {{2 cups}} rice to the pan, stir to combine evenly."
     },
     {
       "id": 4,
-      "text": "Make a well in the middle of the pan, add butter and garlic to well. Allow the butter to melt, then stir it and the garlic into the rice."
+      "text": "Make a well in the middle of the pan, add the {{2 tablespoons}} butter and {{1 teaspoons}} garlic to well. Allow the butter to melt, then stir it and the garlic into the rice."
     },
     {
       "id": 5,
-      "text": "Add sesame seeds, salt, pepper, and rice wine, stir."
+      "text": "Add the {{1 teaspoons}} sesame seeds, salt, pepper, and {{1 tablespoons}} rice wine, stir."
     },
     {
       "id": 6,
-      "text": "Add soy sauce, cook 1 min, stirring constantly."
+      "text": "Add the {{2 tablespoons}} soy sauce, cook 1 min, stirring constantly."
     }
   ],
   "keywords": [

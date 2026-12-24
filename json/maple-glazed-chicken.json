@@ -90,7 +90,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Whisk syrup, soy sauce, lemon juice, garlic, ginger, and pepper together in a bowl. Place chicken in bag with marinade, refrigerate for 2 hours."
+      "text": "Whisk the {{2 tablespoons}} syrup, {{1 tablespoons}} soy sauce, {{2 teaspoons}} lemon juice, {{1 cloves}} garlic, {{1 teaspoons}} ginger, and {{0.25 teaspoons}} pepper together in a bowl. Place the {{2 chicken breasts}} in bag with marinade, refrigerate for 2 hours."
     },
     {
       "id": 2,
@@ -106,7 +106,7 @@
     },
     {
       "id": 5,
-      "text": "Slice the apples into thin slices and line the bottom of a glass baking dish with them."
+      "text": "Slice the {{2}} apples into thin slices and line the bottom of a glass baking dish with them."
     },
     {
       "id": 6,

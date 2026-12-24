@@ -36,7 +36,7 @@
         "value": 2
       },
       "name": "Mozzarella, Shredded",
-      "notes": "divided 1 cup, 1 cup"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -110,7 +110,7 @@
     },
     {
       "id": 2,
-      "text": "Cook Manicotti pasta al dente (about 7 minutes in salted boiling water)."
+      "text": "Cook the {{13}} Manicotti pasta al dente (about 7 minutes in salted boiling water)."
     },
     {
       "id": 3,
@@ -118,11 +118,11 @@
     },
     {
       "id": 4,
-      "text": "In a large bowl, stir together ricotta, one cup of the mozzarella, parmesan, egg, parsley, basil, salt, pepper, and nutmeg until thoroughly combined."
+      "text": "In a large bowl, stir together the {{2 cups}} ricotta, {{1 cups}} of the mozzarella, {{0.5 cups}} parmesan, {{1 large eggs}}, {{1 tablespoons}} parsley, {{1 tablespoons}} basil, {{1 teaspoons}} salt, {{0.5 teaspoons}} pepper, and {{0.125 teaspoons}} nutmeg until thoroughly combined."
     },
     {
       "id": 5,
-      "text": "Evenly spread some of the tomato sauce on the bottom of a 13\" x 9\" baking dish."
+      "text": "Evenly spread some of the {{5 cups}} tomato sauce on the bottom of a 13\" x 9\" baking dish."
     },
     {
       "id": 6,
@@ -130,11 +130,11 @@
     },
     {
       "id": 7,
-      "text": "Spread remaining tomato sauce over the pasta."
+      "text": "Spread the remaining tomato sauce over the pasta."
     },
     {
       "id": 8,
-      "text": "Evenly sprinkle the remaining mozzarella cheese over the pasta."
+      "text": "Evenly sprinkle the remaining {{1 cups}} mozzarella cheese over the pasta."
     },
     {
       "id": 9,

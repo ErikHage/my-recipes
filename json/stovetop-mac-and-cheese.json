@@ -98,15 +98,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Cook and drain the macaroni."
+      "text": "Cook and drain the {{2 cups}} macaroni."
     },
     {
       "id": 2,
-      "text": "While pasta cooks, melt butter in a large pot over medium heat."
+      "text": "While pasta cooks, melt the {{2 tablespoons}} butter in a large pot over medium heat."
     },
     {
       "id": 3,
-      "text": "Use a silicone spatula to stir in the flour."
+      "text": "Use a silicone spatula to stir in the {{2 tablespoons}} flour."
     },
     {
       "id": 4,
@@ -114,7 +114,7 @@
     },
     {
       "id": 5,
-      "text": "Add the heavy cream and milk in splashes, stirring continuously (If you add too quickly you'll break the roux and the sauce will be thin)."
+      "text": "Add the {{0.5 cups}} heavy cream and {{1 cups}} milk in splashes, stirring continuously (If you add too quickly you'll break the roux and the sauce will be thin)."
     },
     {
       "id": 6,
@@ -122,11 +122,11 @@
     },
     {
       "id": 7,
-      "text": "Add the seasonings and reduce heat to low."
+      "text": "Add the {{0.5 teaspoons}} mustard powder, {{0.5 teaspoons}} onion powder, {{0.25 teaspoons}} salt, and {{0.25 teaspoons}} black pepper and reduce heat to low."
     },
     {
       "id": 8,
-      "text": "Gradually sprinkle in the shredded cheese."
+      "text": "Gradually sprinkle in the {{1.5 cups}} shredded cheese."
     },
     {
       "id": 9,

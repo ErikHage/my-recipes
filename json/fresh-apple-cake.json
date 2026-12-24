@@ -62,15 +62,15 @@
     },
     {
       "id": 2,
-      "text": "Place apples in pan, sprinkle with dry cake mix."
+      "text": "Place the {{7}} apples in pan, sprinkle with the {{1 packages}} dry cake mix."
     },
     {
       "id": 3,
-      "text": "In small bowl, combine sugar and cinnamon, sprinkle over cake mix."
+      "text": "In small bowl, combine the {{2 tablespoons}} sugar and {{1 tablespoons}} cinnamon, sprinkle over cake mix."
     },
     {
       "id": 4,
-      "text": "Drizzle with melted butter."
+      "text": "Drizzle with the {{0.5 cups}} melted butter."
     },
     {
       "id": 5,

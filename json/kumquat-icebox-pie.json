@@ -58,19 +58,19 @@
   "steps": [
     {
       "id": 1,
-      "text": "Beat condensed milk and cool whip in a bowl with an electric mixer."
+      "text": "Beat the {{14 fluid ounces}} condensed milk and {{8 ounces}} cool whip in a bowl with an electric mixer."
     },
     {
       "id": 2,
-      "text": "Add lemon juice and beat until thickened."
+      "text": "Add the {{0.5 cups}} lemon juice and beat until thickened."
     },
     {
       "id": 3,
-      "text": "Stir in kumquat puree."
+      "text": "Stir in the {{0.67 cups}} kumquat puree."
     },
     {
       "id": 4,
-      "text": "Pour into pie crust."
+      "text": "Pour into {{1 pie crusts}}."
     },
     {
       "id": 5,

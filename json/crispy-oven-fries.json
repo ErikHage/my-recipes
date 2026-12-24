@@ -46,7 +46,7 @@
     },
     {
       "id": 2,
-      "text": "Cut the potatoes into fries of the size you like, leaving the skin on."
+      "text": "Cut the {{4 large}} potatoes into fries of the size you like, leaving the skin on."
     },
     {
       "id": 3,
@@ -58,7 +58,7 @@
     },
     {
       "id": 5,
-      "text": "Toss the fries with the oil and seasoning, then spread them on the pan in a single layer."
+      "text": "Toss the fries with the {{2 tablespoons}} oil and {{1 tablespoons}} seasoning, then spread them on the pan in a single layer."
     },
     {
       "id": 6,

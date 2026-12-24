@@ -36,7 +36,7 @@
         "value": 1
       },
       "name": "Vanilla Sugar",
-      "notes": "divided 1/2, 1/2"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -62,7 +62,7 @@
     },
     {
       "id": 2,
-      "text": "In a medium saucepan, place heavy cream, vanilla bean, pod and scrapings. Heat over medium-high heat until mixture comes to a boil."
+      "text": "In a medium saucepan, place the {{1 quarts}} heavy cream and {{1 vanilla beans}}, pod and scrapings. Heat over medium-high heat until mixture comes to a boil."
     },
     {
       "id": 3,
@@ -70,7 +70,7 @@
     },
     {
       "id": 4,
-      "text": "In a medium bowl whisk 1/2 cup of the sugar with the egg yolks until well blended and starts to lighten in color."
+      "text": "In a medium bowl whisk {{0.5 cups}} of the sugar with the {{6}} egg yolks until well blended and starts to lighten in color."
     },
     {
       "id": 5,
@@ -78,7 +78,7 @@
     },
     {
       "id": 6,
-      "text": "Divide mixture evenly between six seven or eight ounce ramekins. Place ramekins into roasting pan over a dish towel (or paper towel). Pour hot water into pan to come halfway up ramekins."
+      "text": "Divide mixture evenly between six seven or eight ounce ramekins. Place ramekins into roasting pan over a dish towel (or paper towel). Pour the {{2 quarts}} hot water into pan to come halfway up ramekins."
     },
     {
       "id": 7,
@@ -94,7 +94,7 @@
     },
     {
       "id": 10,
-      "text": "Divide remaining 1/2 cup sugar among the 6 ramekins. Spread sugar evenly over top."
+      "text": "Divide the remaining {{0.5 cups}} sugar among the 6 ramekins. Spread sugar evenly over top."
     },
     {
       "id": 11,

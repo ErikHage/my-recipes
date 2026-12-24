@@ -110,7 +110,7 @@
     },
     {
       "id": 2,
-      "text": "Butcher the pheasants."
+      "text": "Butcher the {{9}} pheasants."
     },
     {
       "id": 3,
@@ -126,7 +126,7 @@
     },
     {
       "id": 6,
-      "text": "Mix together the cream of chicken soup, cream of mushroom soup, chicken stock, sour cream, heavy cream, onion, and pepper."
+      "text": "Mix together the {{2 cans}} cream of chicken soup, {{2 cans}} cream of mushroom soup, {{2 cans}} chicken stock, {{1 cups}} sour cream, {{2 cups}} heavy cream, {{1 onions}}, and pepper."
     },
     {
       "id": 7,

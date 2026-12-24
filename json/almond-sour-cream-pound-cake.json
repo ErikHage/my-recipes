@@ -90,23 +90,23 @@
     },
     {
       "id": 3,
-      "text": "Cream the butter and sugar in an electric mixer."
+      "text": "Cream the {{1 cups}} butter and {{3 cups}} sugar in an electric mixer."
     },
     {
       "id": 4,
-      "text": "Add sour cream to creamed mixture."
+      "text": "Add the {{1 cups}} sour cream to creamed mixture."
     },
     {
       "id": 5,
-      "text": "In a separate bowl, sift together the flour and baking soda."
+      "text": "In a separate bowl, sift together the {{3 cups}} flour and {{0.5 teaspoons}} baking soda."
     },
     {
       "id": 6,
-      "text": "Add dry mixture to creamed mixture, alternately with the eggs (1 at a time), beating after each addition."
+      "text": "Add dry mixture to creamed mixture, alternately with the {{6}} eggs (1 at a time), beating after each addition."
     },
     {
       "id": 7,
-      "text": "Add extracts, stir to combine."
+      "text": "Add the {{0.5 teaspoons}} orange extract and {{0.5 teaspoons}} almond extract, stir to combine."
     },
     {
       "id": 8,

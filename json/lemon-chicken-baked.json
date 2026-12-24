@@ -110,11 +110,11 @@
     },
     {
       "id": 2,
-      "text": "Warm olive oil in small saucepan over medium-low heat, then add garlic and cook for 1 minute. Don't let garlic turn brown."
+      "text": "Warm the {{0.25 cups}} olive oil in small saucepan over medium-low heat, then add the {{3 tablespoons}} garlic and cook for 1 minute. Don't let garlic turn brown."
     },
     {
       "id": 3,
-      "text": "Remove from heat, add white wine, lemon zest, lemon juice, oregano, thyme, and 1 teaspoon salt."
+      "text": "Remove from heat, add the {{0.33 cups}} white wine, {{1 tablespoons}} lemon zest, {{2 tablespoons}} lemon juice, {{1.5 teaspoons}} oregano, {{1 teaspoons}} thyme, and {{1 teaspoons}} salt."
     },
     {
       "id": 4,
@@ -122,11 +122,11 @@
     },
     {
       "id": 5,
-      "text": "Pat chicken dry and place them over the sauce. Brush with olive oil and sprinkle with salt and pepper."
+      "text": "Pat the {{4 chicken breasts}} dry and place them over the sauce. Brush with olive oil and sprinkle with salt and pepper."
     },
     {
       "id": 6,
-      "text": "Cut lemon into 8 wedges and tuck amongst the chicken."
+      "text": "Cut {{1 lemons}} into 8 wedges and tuck amongst the chicken."
     },
     {
       "id": 7,

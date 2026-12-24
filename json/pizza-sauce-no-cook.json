@@ -82,11 +82,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Mix tomato paste and sauce together in a medium bowl and whisk until well combined, with no lumps."
+      "text": "Mix the {{6 ounces}} tomato paste and {{15 fluid ounces}} tomato sauce together in a medium bowl and whisk until well combined, with no lumps."
     },
     {
       "id": 2,
-      "text": "Add remaining ingredients and mix well."
+      "text": "Add the {{2 tablespoons}} oregano, {{2 tablespoons}} Italian seasoning, {{0.5 teaspoons}} garlic powder, {{0.5 teaspoons}} onion powder, {{0.5 tablespoons}} salt, and {{0.25 teaspoons}} pepper and mix well."
     },
     {
       "id": 3,

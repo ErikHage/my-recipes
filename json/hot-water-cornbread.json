@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Mix cornmeal and sugar in a medium bowl."
+      "text": "Mix the {{1 cups}} cornmeal and {{1 tablespoons}} sugar in a medium bowl."
     },
     {
       "id": 2,
-      "text": "Add boiling water and shortening, stir until shortening melts."
+      "text": "Add the {{0.75 cups}} boiling water and {{1 tablespoons}} shortening, stir until shortening melts."
     },
     {
       "id": 3,

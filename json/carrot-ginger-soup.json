@@ -82,19 +82,19 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a saucepan over medium heat, melt the butter."
+      "text": "In a saucepan over medium heat, melt the {{3 tablespoons}} butter."
     },
     {
       "id": 2,
-      "text": "Add the carrots and onions, cook for 5-8 minutes, stirring occasionally (do not let onions or carrots brown)."
+      "text": "Add the {{1.5 pounds}} carrots and {{2 cups}} onions, cook for 5-8 minutes, stirring occasionally (do not let onions or carrots brown)."
     },
     {
       "id": 3,
-      "text": "Sprinkle salt over the pan as it cooks."
+      "text": "Sprinkle the {{1 teaspoons}} salt over the pan as it cooks."
     },
     {
       "id": 4,
-      "text": "Add stock, [water,] ginger, and strips of orange skin, and simmer for 20 minutes, covered."
+      "text": "Add the {{4 cups}} stock (or half stock and half water), {{1 teaspoons}} ginger, and {{3 large strips}} of orange skin, and simmer for 20 minutes, covered."
     },
     {
       "id": 5,

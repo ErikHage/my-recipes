@@ -98,11 +98,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Whisk oats, oat flour, stevia, and 1 Tablespoon of the protein powder in a mixing bowl until combined."
+      "text": "Whisk the {{0.33 cups}} oats, {{0.33 cups}} oat flour, {{1 tablespoons}} stevia, and {{1 tablespoons}} of the protein powder in a mixing bowl until combined."
     },
     {
       "id": 2,
-      "text": "Add lemon zest and drizzle melted butter, stirring to combine."
+      "text": "Add the zest of {{1 lemons}} and drizzle the {{0.33 cups}} melted butter, stirring to combine."
     },
     {
       "id": 3,
@@ -114,11 +114,11 @@
     },
     {
       "id": 5,
-      "text": "Whisk yogurt and 3 scoops protein powder together until combined."
+      "text": "Whisk the {{1.5 cups}} yogurt and {{3 scoops}} protein powder together until combined."
     },
     {
       "id": 6,
-      "text": "In another bowl, dissolve gelatin in the water and lemon juice, whisking until smooth."
+      "text": "In another bowl, dissolve the {{2 packets}} gelatin in {{6 tablespoons}} warm water and {{2 tablespoons}} lemon juice, whisking until smooth."
     },
     {
       "id": 7,

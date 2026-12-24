@@ -98,15 +98,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Sift the flour, salt, baking soda, and baking powder together in a large bowl. Set aside."
+      "text": "Sift the {{2.75 cups}} flour, {{1 teaspoons}} salt, {{1 teaspoons}} baking soda, and {{1 teaspoons}} baking powder together in a large bowl. Set aside."
     },
     {
       "id": 2,
-      "text": "Cream together the butter, sugar, and brown sugar in a mixer with beater attachment until light and smooth."
+      "text": "Cream together the {{2.5 sticks}} butter, {{0.25 cups}} sugar, and {{1.75 cups}} brown sugar in a mixer with beater attachment until light and smooth."
     },
     {
       "id": 3,
-      "text": "Add eggs one at a time, then add vanilla extract."
+      "text": "Add the {{2}} eggs one at a time, then add the {{2 teaspoons}} vanilla extract."
     },
     {
       "id": 4,
@@ -114,7 +114,7 @@
     },
     {
       "id": 5,
-      "text": "Stir in chocolate chips by hand."
+      "text": "Stir in the {{2 cups}} chocolate chips by hand."
     },
     {
       "id": 6,

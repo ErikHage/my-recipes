@@ -78,7 +78,7 @@
     },
     {
       "id": 2,
-      "text": "Toss the tomatillos, peppers, and onion with the oil in a large bowl."
+      "text": "Toss the {{1 pounds}} tomatillos, {{1 poblanos}}, {{1 habanadas}}, and {{0.5 large onions}} with the {{1.5 teaspoons}} oil in a large bowl."
     },
     {
       "id": 3,
@@ -86,7 +86,7 @@
     },
     {
       "id": 4,
-      "text": "Let the charred vegetables cool slightly and then blend them on high with the cilantro and salt until smooth."
+      "text": "Let the charred vegetables cool slightly and then blend them on high with the {{1 cups}} cilantro and {{0.5 teaspoons}} salt until smooth."
     },
     {
       "id": 5,

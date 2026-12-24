@@ -50,15 +50,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine flour and salt in a food processor, pulse 2-3 times."
+      "text": "Combine the {{9 ounces}} flour and {{1 teaspoons}} salt in a food processor, pulse 2-3 times."
     },
     {
       "id": 2,
-      "text": "Add the lard to the processor in 4-5 chunks, pulse 10-15 times, until mixture resembles coarse crumbs."
+      "text": "Add the {{0.33 cups}} lard to the processor in 4-5 chunks, pulse 10-15 times, until mixture resembles coarse crumbs."
     },
     {
       "id": 3,
-      "text": "Add water in steady stream as processor is running, until a ball of dough begins to form, about 30 seconds."
+      "text": "Add the {{0.5 cups}} water in steady stream as processor is running, until a ball of dough begins to form, about 30 seconds."
     },
     {
       "id": 4,

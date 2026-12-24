@@ -82,15 +82,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Mix all ingredients, except butter, together in a large bowl."
+      "text": "Mix the {{6 cups}} apples, {{0.5 cups}} sugar, {{1 teaspoons}} cinnamon, {{1 teaspoons}} vanilla extract, {{1 tablespoons}} applejack, and juice of {{1 lemons}} together in a large bowl."
     },
     {
       "id": 2,
-      "text": "Pour mixture into pie crust."
+      "text": "Pour mixture into {{1 pie crusts}}."
     },
     {
       "id": 3,
-      "text": "Dot the butter on top of the filling before covering."
+      "text": "Dot the {{1 tablespoons}} butter on top of the filling before covering."
     },
     {
       "id": 4,

@@ -190,19 +190,19 @@
     },
     {
       "id": 2,
-      "text": "In a large pan, melt the butter and olive oil over medium heat."
+      "text": "In a large pan, melt the {{1 teaspoons}} butter and {{1 teaspoons}} olive oil over medium heat."
     },
     {
       "id": 3,
-      "text": "Add in onions, garlic, ginger, cumin, coriander, turmeric, chili powder, pepper flakes, and tomato paste."
+      "text": "Add in {{1 onions}} and the {{2 tablespoons}} garlic, {{2 tablespoons}} ginger, {{2 teaspoons}} cumin, {{2 teaspoons}} coriander, {{2 teaspoons}} turmeric, {{2 teaspoons}} chili powder, {{1 teaspoons}} pepper flakes, and {{1 tablespoons}} tomato paste."
     },
     {
       "id": 4,
-      "text": "Mix and stir for a few minutes, then add the chicken. Stir and cook for about 5 minutes, until the chicken is not pink anymore."
+      "text": "Mix and stir for a few minutes, then add the {{1.5 pounds}} chicken. Stir and cook for about 5 minutes, until the chicken is not pink anymore."
     },
     {
       "id": 5,
-      "text": "Stir in the diced tomatoes and chicken broth. Stir and mix and scrape the pan."
+      "text": "Stir in the {{14.5 ounces}} diced tomatoes and {{0.5 cups}} chicken broth. Stir and mix and scrape the pan."
     },
     {
       "id": 6,
@@ -210,7 +210,7 @@
     },
     {
       "id": 7,
-      "text": "After 3.5 hours, stir in the diced zucchini, bell pepper, chickpeas, cilantro, lemon juice, and some salt & pepper to taste."
+      "text": "After 3.5 hours, stir in the {{1 cups}} diced zucchini, {{1 bell peppers}}, {{14.5 ounces}} chickpeas, {{0.25 cups}} cilantro, {{2 tablespoons}} lemon juice, and some salt & pepper to taste."
     },
     {
       "id": 8,

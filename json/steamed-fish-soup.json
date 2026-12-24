@@ -86,11 +86,11 @@
     },
     {
       "id": 2,
-      "text": "In the soup bowl, add ginger, brown sugar, cooking wine, salt, and a half cup hot water (like from a tea kettle)."
+      "text": "In the soup bowl, add the {{4 slices}} ginger, {{1 teaspoons}} brown sugar, {{2 tablespoons}} cooking wine, salt, and {{0.5 cups}} hot water (like from a tea kettle)."
     },
     {
       "id": 3,
-      "text": "Stir ingredients together, then add fish to soup bowl."
+      "text": "Stir ingredients together, then add the {{3 pieces}} fish to soup bowl."
     },
     {
       "id": 4,

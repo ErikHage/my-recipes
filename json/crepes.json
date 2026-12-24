@@ -58,7 +58,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all ingredients in blender and pulse for 10 seconds."
+      "text": "Combine the {{2}} eggs, {{0.75 cups}} milk, {{0.5 cups}} water, {{1 cups}} flour, and {{3 tablespoons}} melted butter in blender and pulse for 10 seconds."
     },
     {
       "id": 2,

@@ -110,11 +110,11 @@
     },
     {
       "id": 2,
-      "text": "Combine sugars, oil, and eggs and mix until combined."
+      "text": "Combine the {{1.5 cups}} sugar, {{0.33 cups}} brown sugar, {{0.75 cups}} oil, and {{2 large}} eggs and mix until combined."
     },
     {
       "id": 3,
-      "text": "In another bowl, mix flour, baking soda, baking powder, salt, cinnamon."
+      "text": "In another bowl, mix the {{2 cups}} flour, {{0.75 teaspoons}} baking soda, {{0.75 teaspoons}} baking powder, {{0.5 teaspoons}} salt, and {{2.5 teaspoons}} cinnamon."
     },
     {
       "id": 4,
@@ -122,7 +122,7 @@
     },
     {
       "id": 5,
-      "text": "Fold in zucchini and walnuts."
+      "text": "Fold in the {{1.5 cups}} zucchini and {{0.75 cups}} walnuts."
     },
     {
       "id": 6,

@@ -122,7 +122,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Thaw pork completely in the refrigerator."
+      "text": "Thaw the {{9 pounds}} pork completely in the refrigerator."
     },
     {
       "id": 2,
@@ -134,7 +134,7 @@
     },
     {
       "id": 4,
-      "text": "Mix all of the rub ingredients together and coat the pork thoroughly (cumin, paprika, cayenne, garlic powder, onion powder, salt, black pepper)."
+      "text": "Mix all of the rub ingredients together and coat the pork thoroughly ({{1 tablespoons}} cumin, {{2 teaspoons}} paprika, {{0.5 teaspoons}} cayenne, {{2 teaspoons}} garlic powder, {{2 teaspoons}} onion powder, {{2 teaspoons}} salt, {{1 teaspoons}} black pepper)."
     },
     {
       "id": 5,
@@ -142,7 +142,7 @@
     },
     {
       "id": 6,
-      "text": "In the instant pot, add in this order: chicken broth, sliced onions, smashed garlic, pork, pour salsa over the top. Don't stir, the salsa on top helps prevent scorching."
+      "text": "In the instant pot, add in this order: {{1 cups}} chicken broth, {{2}} sliced onions, {{10 cloves}} smashed garlic, pork, pour the {{32 fluid ounces}} salsa over the top. Don't stir, the salsa on top helps prevent scorching."
     },
     {
       "id": 7,
@@ -170,7 +170,7 @@
     },
     {
       "id": 13,
-      "text": "Stir in the juice of 2 limes."
+      "text": "Stir in the juice of {{2 limes}}."
     },
     {
       "id": 14,

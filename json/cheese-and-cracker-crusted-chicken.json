@@ -82,7 +82,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Crush the crackers, combine with cheese, pepper, and garlic powder on a plate. Scramble the egg in a bowl. Spread the flour on a separate plate."
+      "text": "Crush the {{10}} crackers, combine with the {{0.25 cups}} cheese, pepper, and {{0.125 teaspoons}} garlic powder on a plate. Scramble {{1 eggs}} in a bowl. Spread the {{0.25 cups}} flour on a separate plate."
     },
     {
       "id": 2,
@@ -90,7 +90,7 @@
     },
     {
       "id": 3,
-      "text": "Make sure the chicken is not wet. Dredge the chicken in the flour, then dip in the egg. Place the chicken in the cracker mix, being sure to cover both sides completely."
+      "text": "Make sure the {{2 chicken breasts}} are not wet. Dredge the chicken in the flour, then dip in the egg. Place the chicken in the cracker mix, being sure to cover both sides completely."
     },
     {
       "id": 4,

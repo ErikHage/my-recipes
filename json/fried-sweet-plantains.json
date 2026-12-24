@@ -42,11 +42,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a frying pan, heat oil over medium heat."
+      "text": "In a frying pan, heat the {{1 cups}} oil over medium heat."
     },
     {
       "id": 2,
-      "text": "Peel plantains and cut into 1/2 inch thick slices. Add to the frying pan."
+      "text": "Peel the {{2}} plantains and cut into 1/2 inch thick slices. Add to the frying pan."
     },
     {
       "id": 3,

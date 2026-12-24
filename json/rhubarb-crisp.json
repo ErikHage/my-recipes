@@ -36,7 +36,7 @@
         "kind": "cups",
         "value": 1.25
       },
-      "notes": "divided 3/4 and 1/2"
+      "notes": "divided"
     },
     {
       "name": "Ground Cinnamon",
@@ -44,7 +44,7 @@
         "kind": "teaspoons",
         "value": 1
       },
-      "notes": "divided 1/2 and 1/2"
+      "notes": "divided"
     },
     {
       "name": "Oats",
@@ -90,7 +90,7 @@
     },
     {
       "id": 3,
-      "text": "Combine rhubarb, cornstarch, 3/4 cup sugar, and 1/2 tsp cinnamon in a large bowl."
+      "text": "Combine the {{2 pounds}} rhubarb, {{0.25 cups}} cornstarch, {{0.75 cups}} of the sugar, and {{0.5 teaspoons}} of the cinnamon in a large bowl."
     },
     {
       "id": 4,
@@ -98,7 +98,7 @@
     },
     {
       "id": 5,
-      "text": "Combine oats, flour, remaining 1/2 cup sugar, remaining 1/2 tsp cinnamon and salt in a large bowl. Cut in butter until crumbs form."
+      "text": "Combine the {{1 cups}} oats, {{0.5 cups}} flour, remaining {{0.5 cups}} sugar, remaining {{0.5 teaspoons}} cinnamon and salt in a large bowl. Cut in the {{0.5 cups}} butter until crumbs form."
     },
     {
       "id": 6,

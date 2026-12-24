@@ -82,11 +82,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a small bowl, lightly whisk the egg yolks, then add the milk and the melted (and cooled) butter."
+      "text": "In a small bowl, lightly whisk the yolks of the {{2 large}} eggs, then add the {{1 cups}} milk and the {{2 tablespoons}} melted (and cooled) butter."
     },
     {
       "id": 2,
-      "text": "In another bowl mix together the baking powder, flour, salt, and sugar."
+      "text": "In another bowl mix together the {{0.5 teaspoons}} baking powder, {{1 cups}} flour, {{0.25 teaspoons}} salt, and {{0.5 tablespoons}} sugar."
     },
     {
       "id": 3,

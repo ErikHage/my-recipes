@@ -74,15 +74,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine sugar, starch, water, zest, juice in saucepan, cook over med-high heat for about 5 minutes."
+      "text": "Combine the {{1.5 cups}} sugar, {{3 tablespoons}} starch, {{2 tablespoons}} Grand Marnier (or water), {{1.5 teaspoons}} zest, and {{0.5 cups}} juice in saucepan, cook over med-high heat for about 5 minutes."
     },
     {
       "id": 2,
-      "text": "Stir in berries and simmer, stirring, until berries burst, about 5 minutes."
+      "text": "Stir in the {{1.5 cups}} berries and simmer, stirring, until berries burst, about 5 minutes."
     },
     {
       "id": 3,
-      "text": "Add butter and stir until melted, remove from heat and allow to cool."
+      "text": "Add the {{1.5 tablespoons}} butter and stir until melted, remove from heat and allow to cool."
     }
   ],
   "keywords": [

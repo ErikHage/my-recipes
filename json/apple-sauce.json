@@ -58,7 +58,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Peel and core the apples."
+      "text": "Peel and core the {{12}} apples."
     },
     {
       "id": 2,
@@ -70,7 +70,7 @@
     },
     {
       "id": 4,
-      "text": "In a large (6-8 qt) saucepot, add the apple cider cinnamon, nutmeg, and the apples."
+      "text": "In a large (6-8 qt) saucepot, add the {{2 cups}} apple cider, {{0.5 teaspoons}} cinnamon, {{1 pinches}} nutmeg, and the apples."
     },
     {
       "id": 5,
@@ -86,7 +86,7 @@
     },
     {
       "id": 8,
-      "text": "Add brown sugar to taste."
+      "text": "Add the {{2 tablespoons}} brown sugar, to taste."
     }
   ],
   "keywords": [

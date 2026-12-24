@@ -114,11 +114,11 @@
     },
     {
       "id": 3,
-      "text": "Cream the margarine in a bowl until light and fluffy."
+      "text": "Cream the {{150 grams}} margarine in a bowl until light and fluffy."
     },
     {
       "id": 4,
-      "text": "Add caster sugar, self-rising flour, eggs, baking powder, ground almonds, and milk and mix until well combined."
+      "text": "Add the {{150 grams}} caster sugar, {{100 grams}} self-rising flour, {{3}} eggs, {{1 teaspoons}} baking powder, {{60 grams}} ground almonds, and {{1 tablespoons}} milk and mix until well combined."
     },
     {
       "id": 5,
@@ -130,7 +130,7 @@
     },
     {
       "id": 7,
-      "text": "For icing, mix the icing sugar and lemon juice in a bowl until smooth."
+      "text": "For icing, mix the {{250 grams}} icing sugar and {{3 tablespoons}} lemon juice in a bowl until smooth."
     },
     {
       "id": 8,
@@ -138,7 +138,7 @@
     },
     {
       "id": 9,
-      "text": "Fill the holes with raspberry jam."
+      "text": "Fill the holes with the {{90 grams}} raspberry jam."
     },
     {
       "id": 10,
@@ -146,7 +146,7 @@
     },
     {
       "id": 11,
-      "text": "Top with a candied cherry."
+      "text": "Top each with one of the {{12}} candied cherries."
     }
   ],
   "keywords": [

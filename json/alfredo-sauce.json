@@ -58,19 +58,19 @@
   "steps": [
     {
       "id": 1,
-      "text": "Melt the butter in a medium saucepan over medium low heat."
+      "text": "Melt the {{0.25 cups}} butter in a medium saucepan over medium low heat."
     },
     {
       "id": 2,
-      "text": "Add milk and simmer for 5 minutes."
+      "text": "Add the {{1.5 cups}} milk and simmer for 5 minutes."
     },
     {
       "id": 3,
-      "text": "Add garlic and cheese and whisk quickly, heating through."
+      "text": "Add the {{1 cloves}} garlic and {{1.5 cups}} cheese and whisk quickly, heating through."
     },
     {
       "id": 4,
-      "text": "Stir in parsley and serve."
+      "text": "Stir in the {{0.25 cups}} parsley and serve."
     }
   ],
   "keywords": [

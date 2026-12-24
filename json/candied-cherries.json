@@ -42,7 +42,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a heavy bottom pot, add the juice and sugar over low heat."
+      "text": "In a heavy bottom pot, add the {{0.33 cups}} juice and {{0.75 cups}} sugar over low heat."
     },
     {
       "id": 2,
@@ -50,7 +50,7 @@
     },
     {
       "id": 3,
-      "text": "Add cherries and continue to simmer slowly for about 45 minutes, turning now and then."
+      "text": "Add the {{2 cups}} cherries and continue to simmer slowly for about 45 minutes, turning now and then."
     },
     {
       "id": 4,

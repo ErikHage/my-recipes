@@ -106,15 +106,15 @@
     },
     {
       "id": 3,
-      "text": "Combine flour, baking soda, orange zest, cinnamon, and salt, whisk to combine. Set aside."
+      "text": "Combine the {{1.5 cups}} flour, {{1 teaspoons}} baking soda, {{2 teaspoons}} orange zest, {{0.5 teaspoons}} cinnamon, and {{0.5 teaspoons}} salt, whisk to combine. Set aside."
     },
     {
       "id": 4,
-      "text": "In electric mixer, cream sugar and butter until smooth."
+      "text": "In electric mixer, cream the {{1.33 cups}} sugar and {{0.5 cups}} butter until smooth."
     },
     {
       "id": 5,
-      "text": "Add eggs one at a time, then add vanilla."
+      "text": "Add the {{3}} eggs one at a time, then add the {{1 teaspoons}} vanilla."
     },
     {
       "id": 6,
@@ -122,7 +122,7 @@
     },
     {
       "id": 7,
-      "text": "Fold in drained raspberries."
+      "text": "Fold in the {{10 ounces}} drained raspberries."
     },
     {
       "id": 8,

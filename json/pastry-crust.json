@@ -50,11 +50,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a medium bowl, combine flour and salt. Using a pastry blender, cut in shortening until particles are the size of small peas."
+      "text": "In a medium bowl, combine the {{1 cups}} flour and {{0.5 teaspoons}} salt. Using a pastry blender, cut in the {{0.33 cups}} shortening until particles are the size of small peas."
     },
     {
       "id": 2,
-      "text": "Sprinkle Applejack over mixture, 1 Tbsp at a time, while tossing and mixing lightly with a fork."
+      "text": "Sprinkle the {{4 tablespoons}} Applejack over mixture, 1 Tbsp at a time, while tossing and mixing lightly with a fork."
     },
     {
       "id": 3,

@@ -70,15 +70,15 @@
     },
     {
       "id": 2,
-      "text": "In a saucepan add the butter and freshly ground black pepper."
+      "text": "In a saucepan add the {{1 tablespoons}} butter and {{1 pinches}} freshly ground black pepper."
     },
     {
       "id": 3,
-      "text": "After the butter has melted, add the vodka."
+      "text": "After the butter has melted, add the {{0.5 cups}} vodka."
     },
     {
       "id": 4,
-      "text": "When the vodka has reduced by half, add the tomato sauce and heavy cream, stirring frequently."
+      "text": "When the vodka has reduced by half, add the {{29 fluid ounces}} tomato sauce and {{1 cups}} heavy cream, stirring frequently."
     },
     {
       "id": 5,
@@ -86,7 +86,7 @@
     },
     {
       "id": 6,
-      "text": "Season with salt and freshly ground pepper to taste."
+      "text": "Season with {{1 pinches}} salt and freshly ground pepper to taste."
     }
   ],
   "keywords": [

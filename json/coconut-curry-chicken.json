@@ -134,11 +134,11 @@
     },
     {
       "id": 2,
-      "text": "Add chicken, green pepper, and carrot pieces to cooker."
+      "text": "Add the {{2 pounds}} chicken, {{1 green peppers}}, and {{6}} carrots in pieces to cooker."
     },
     {
       "id": 3,
-      "text": "In a blender, add the onion, garlic, tomato paste, coconut milk, salt, curry powder, garam masala and jalapenos, and blend until smooth and creamy."
+      "text": "In a blender, add {{1 onions}}, {{6 garlic cloves}}, and the {{6 ounces}} tomato paste, {{13.5 fluid ounces}} coconut milk, {{1.5 teaspoons}} salt, {{1 tablespoons}} curry powder, {{1 tablespoons}} garam masala and {{2}} jalapenos, and blend until smooth and creamy."
     },
     {
       "id": 4,
@@ -150,7 +150,7 @@
     },
     {
       "id": 6,
-      "text": "30 minutes before it's done, mix the water and tapioca flour in a separate container, then mix them into the curry."
+      "text": "30 minutes before it's done, mix the {{2 tablespoons}} water and {{1.5 tablespoons}} tapioca flour in a separate container, then mix them into the curry."
     },
     {
       "id": 7,

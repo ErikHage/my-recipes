@@ -28,7 +28,7 @@
         "value": 0.375
       },
       "name": "Sliced Almonds",
-      "notes": "divided 0.25 and 0.125"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -110,15 +110,15 @@
     },
     {
       "id": 2,
-      "text": "Blend dates and 0.25 cups of almond slices in a food processor until crumbled."
+      "text": "Blend the {{4}} dates and {{0.25 cups}} of almond slices in a food processor until crumbled."
     },
     {
       "id": 3,
-      "text": "Add almond flour, coconut flour, baking powder, cocoa, and protein powder to a large mixing bowl, whisk thoroughly."
+      "text": "Add the {{0.25 cups}} almond flour, {{0.25 cups}} coconut flour, {{1 tablespoons}} baking powder, {{1 tablespoons}} cocoa, and {{1 scoops}} protein powder to a large mixing bowl, whisk thoroughly."
     },
     {
       "id": 4,
-      "text": "Add date mix, eggs, and milk to bowl and mix until completely blended (like brownie batter)."
+      "text": "Add date mix, {{1 large eggs}}, {{2 large egg whites}}, and the {{0.25 cups}} milk to bowl and mix until completely blended (like brownie batter)."
     },
     {
       "id": 5,
@@ -138,11 +138,11 @@
     },
     {
       "id": 9,
-      "text": "Crush remaining 1/8 of a cup of almonds gently."
+      "text": "Crush the remaining {{0.125 cups}} almonds gently."
     },
     {
       "id": 10,
-      "text": "Microwave chocolate squares for 30 seconds at a time, until soft."
+      "text": "Microwave the {{4}} chocolate squares for 30 seconds at a time, until soft."
     },
     {
       "id": 11,

@@ -94,15 +94,15 @@
     },
     {
       "id": 2,
-      "text": "Brush 1 side of a tortilla with melted butter, place on pan butter side down."
+      "text": "Brush 1 side of one of the {{2}} tortillas with {{1 tablespoons}} of the melted butter, place on pan butter side down."
     },
     {
       "id": 3,
-      "text": "Arrange sliced bananas on tortilla, top evenly with chocolate chips, sprinkle with brown sugar and cinnamon (save a little sugar)."
+      "text": "Arrange {{1 sliced bananas}} on tortilla, top evenly with the {{0.25 cups}} chocolate chips, sprinkle with {{2 tablespoons}} of the brown sugar and the {{0.25 teaspoons}} cinnamon."
     },
     {
       "id": 4,
-      "text": "Place remaining tortilla on top to cover. Brush top of second tortilla with butter and sprinkle the remaining brown sugar."
+      "text": "Place remaining tortilla on top to cover. Brush top of second tortilla with the remaining {{1 tablespoons}} butter and sprinkle the remaining {{1 tablespoons}} brown sugar."
     },
     {
       "id": 5,

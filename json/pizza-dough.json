@@ -74,11 +74,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine flour, sugar, yeast, and salt in a mixer bowl with dough hook attachment."
+      "text": "Combine the {{4 cups}} flour, {{1 teaspoons}} sugar, {{1 packets}} yeast, and {{2 teaspoons}} salt in a mixer bowl with dough hook attachment."
     },
     {
       "id": 2,
-      "text": "While mixer is running, add water and 2 Tbsp oil, then beat until combined and dough forms a ball."
+      "text": "While mixer is running, add the {{1.5 cups}} water and {{2 tablespoons}} of oil, then beat until combined and dough forms a ball."
     },
     {
       "id": 3,
@@ -94,7 +94,7 @@
     },
     {
       "id": 6,
-      "text": "Grease a large bowl with remaining oil and add the dough to the bowl."
+      "text": "Grease a large bowl with the remaining {{2 teaspoons}} oil and add the dough to the bowl."
     },
     {
       "id": 7,

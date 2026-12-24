@@ -66,15 +66,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Peel and chop the potatoes. Toast the bread. Shred the garlic. Set aside."
+      "text": "Peel and chop the {{2}} potatoes. Toast the {{4 slices}} bread. Shred the {{3 cloves}} garlic. Set aside."
     },
     {
       "id": 2,
-      "text": "Bring 5 cups of water to a boil in a large saucepan, reduce to medium heat."
+      "text": "Bring the {{5 cups}} water to a boil in a large saucepan, reduce to medium heat."
     },
     {
       "id": 3,
-      "text": "Add the bouillon cubes and potatoes. Boil for 15-20 minutes, until potatoes are tender."
+      "text": "Add the {{3}} bouillon cubes and potatoes. Boil for 15-20 minutes, until potatoes are tender."
     },
     {
       "id": 4,
@@ -82,7 +82,7 @@
     },
     {
       "id": 5,
-      "text": "When serving, put shredded cheese in bowl, ladle hot soup over it. Cut toast into quarter sized pieces, drop on top of soup. Serve immediately."
+      "text": "When serving, put the {{0.5 cups}} shredded cheese in bowl, ladle hot soup over it. Cut toast into quarter sized pieces, drop on top of soup. Serve immediately."
     }
   ],
   "keywords": [

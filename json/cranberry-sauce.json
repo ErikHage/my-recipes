@@ -50,11 +50,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Wash cranberries and discard any soft or wrinkled ones."
+      "text": "Wash the {{1 pounds}} cranberries and discard any soft or wrinkled ones."
     },
     {
       "id": 2,
-      "text": "Combine orange juice, cranberry juice, and honey in a 2 quart saucepan over medium-high heat."
+      "text": "Combine the {{0.25 cups}} orange juice, {{0.25 cups}} cranberry juice, and {{1 cups}} honey in a 2 quart saucepan over medium-high heat."
     },
     {
       "id": 3,

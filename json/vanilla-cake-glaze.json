@@ -50,15 +50,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Sift confectioner's sugar into a medium sized bowl."
+      "text": "Sift the {{2 cups}} confectioner's sugar into a medium sized bowl."
     },
     {
       "id": 2,
-      "text": "Add the melted butter, the vanilla extract, and 2 Tablespoons of the milk."
+      "text": "Add the {{0.25 cups}} melted butter, the {{1.5 teaspoons}} vanilla extract, and {{2 tablespoons}} of the milk."
     },
     {
       "id": 3,
-      "text": "Beat with an electric mixer until smooth and creamy, adding a little more milk if necessary to reach desired consistency."
+      "text": "Beat with an electric mixer until smooth and creamy, adding up to {{2 tablespoons}} more milk if necessary to reach desired consistency."
     },
     {
       "id": 4,

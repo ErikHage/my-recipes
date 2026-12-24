@@ -50,7 +50,7 @@
     },
     {
       "id": 3,
-      "text": "Stretch out pizza dough onto a lightly floured surface, and cut out 8 4\" rounds of dough."
+      "text": "Stretch out {{1 crusts}} pizza dough onto a lightly floured surface, and cut out 8 4\" rounds of dough."
     },
     {
       "id": 4,
@@ -58,7 +58,7 @@
     },
     {
       "id": 5,
-      "text": "Add 1 tsp of cheese to each cup, then 1 Tbsp of sauce, then top with 1 Tbsp of cheese."
+      "text": "Add 1 tsp of the {{0.67 cups}} cheese to each cup, then 1 Tbsp of the {{0.5 cups}} sauce, then top with 1 Tbsp of cheese."
     },
     {
       "id": 6,

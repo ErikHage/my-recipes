@@ -74,11 +74,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Measure the flour into a large bowl and rub in the butter with your fingertips until the mixture resembles fine breadcrumbs (can also use a food processor)."
+      "text": "Measure the {{250 grams}} flour into a large bowl and rub in the {{130 grams}} butter with your fingertips until the mixture resembles fine breadcrumbs (can also use a food processor)."
     },
     {
       "id": 2,
-      "text": "Add about 3 Tablespoons of water and mix to form a firm dough."
+      "text": "Add about {{3 tablespoons}} of water and mix to form a firm dough."
     },
     {
       "id": 3,
@@ -94,7 +94,7 @@
     },
     {
       "id": 6,
-      "text": "Remove about 150g of the pastry from the main ball and set aside for lattice top."
+      "text": "Remove about {{150 grams}} of the pastry from the main ball and set aside for lattice top."
     },
     {
       "id": 7,
@@ -114,15 +114,15 @@
     },
     {
       "id": 11,
-      "text": "Egg wash and set in fridge, do not cut yet (do not egg wash once laid on tart)."
+      "text": "Egg wash (using {{1 beaten eggs}}) and set in fridge, do not cut yet (do not egg wash once laid on tart)."
     },
     {
       "id": 12,
-      "text": "Heat syrup gently in large pan, but do not bring to a boil."
+      "text": "Heat the {{400 grams}} syrup gently in large pan, but do not bring to a boil."
     },
     {
       "id": 13,
-      "text": "Once melted add the breadcrumbs, lemon juice, and lemon zest (add more breadcrumbs if runny)."
+      "text": "Once melted add the {{150 grams}} breadcrumbs, and the juice and zest of {{2 lemons}} (add more breadcrumbs if runny)."
     },
     {
       "id": 14,

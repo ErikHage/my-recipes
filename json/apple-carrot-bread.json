@@ -138,15 +138,15 @@
     },
     {
       "id": 3,
-      "text": "In a large bowl, add the egg, brown sugar, oil, sugar, greek yogurt, vanilla, cinnamon, and nutmeg, and whisk to combine."
+      "text": "In a large bowl, add {{1 large eggs}}, {{0.5 cups}} brown sugar, {{0.33 cups}} oil, {{0.25 cups}} sugar, {{0.25 cups}} greek yogurt, {{2 teaspoons}} vanilla, {{2 teaspoons}} cinnamon, and {{0.5 teaspoons}} nutmeg, and whisk to combine."
     },
     {
       "id": 4,
-      "text": "Add the flour, baking powder, baking soda, and salt, and fold to combine."
+      "text": "Add the {{1 cups}} flour, {{0.5 teaspoons}} baking powder, {{0.5 teaspoons}} baking soda, and {{1 pinches}} salt, and fold to combine."
     },
     {
       "id": 5,
-      "text": "Add the carrots and apples, and fold gently to combine."
+      "text": "Add the {{0.75 cups}} carrots and {{0.75 cups}} apples, and fold gently to combine."
     },
     {
       "id": 6,

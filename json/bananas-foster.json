@@ -74,27 +74,27 @@
   "steps": [
     {
       "id": 1,
-      "text": "Melt butter in frying pan."
+      "text": "Melt the {{1.5 tablespoons}} butter in frying pan."
     },
     {
       "id": 2,
-      "text": "Add sugar and blend well."
+      "text": "Add the {{2 tablespoons}} brown sugar and blend well."
     },
     {
       "id": 3,
-      "text": "Add bananas to pan."
+      "text": "Add {{1 sliced bananas}} to pan."
     },
     {
       "id": 4,
-      "text": "Sprinkle cinnamon and saute for 1 minute."
+      "text": "Sprinkle the {{1 teaspoons}} cinnamon and saute for 1 minute."
     },
     {
       "id": 5,
-      "text": "Pour rum and liqueur over bananas and ignite, basting banana with flaming liquid."
+      "text": "Pour the {{1 fluid ounces}} rum and {{0.5 fluid ounces}} liqueur over bananas and ignite, basting banana with flaming liquid."
     },
     {
       "id": 6,
-      "text": "When flame goes out, pour over ice cream and serve."
+      "text": "When flame goes out, pour over the {{3 scoops}} ice cream and serve."
     }
   ],
   "keywords": [

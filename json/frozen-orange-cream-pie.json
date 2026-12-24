@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Beat yogurt and orange juice concentrate in large bowl with electric mixer on medium speed until well blended. Spread into crust."
+      "text": "Beat the {{1 quarts}} yogurt and {{6 fluid ounces}} orange juice concentrate in large bowl with electric mixer on medium speed until well blended. Spread into {{1 crusts}}."
     },
     {
       "id": 2,
-      "text": "Freeze 4 hours or until firm. Top with the cool whip and oranges just before serving."
+      "text": "Freeze 4 hours or until firm. Top with the {{1 cups}} cool whip and {{2 pieces}} orange slices just before serving."
     }
   ],
   "keywords": [

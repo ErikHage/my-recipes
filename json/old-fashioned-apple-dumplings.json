@@ -90,15 +90,15 @@
     },
     {
       "id": 3,
-      "text": "Peel and core each apple."
+      "text": "Peel and core each of the {{6}} apples."
     },
     {
       "id": 4,
-      "text": "Cut and roll dough into 6 equal pieces, about 7\" x 7\" each."
+      "text": "Cut and roll the {{2 sheets}} dough into {{6}} equal pieces, about 7\" x 7\" each."
     },
     {
       "id": 5,
-      "text": "In a small bowl, stir together granulated sugar and apple pie spice."
+      "text": "In a small bowl, stir together the {{6 tablespoons}} granulated sugar and {{1 teaspoons}} apple pie spice."
     },
     {
       "id": 6,
@@ -106,7 +106,7 @@
     },
     {
       "id": 7,
-      "text": "In the center of each apple, place a 1/2 Tbsp. of butter and 1 Tbsp. of the sugar mixture."
+      "text": "In the center of each apple, place a 1/2 Tbsp. of the {{3 tablespoons}} butter and 1 Tbsp. of the sugar mixture."
     },
     {
       "id": 8,
@@ -118,7 +118,7 @@
     },
     {
       "id": 10,
-      "text": "In a saucepan over medium heat, add the brown sugar, apple juice, and 1/4 cup butter."
+      "text": "In a saucepan over medium heat, add the {{0.75 cups}} brown sugar, {{1 cups}} apple juice, and {{0.25 cups}} butter."
     },
     {
       "id": 11,

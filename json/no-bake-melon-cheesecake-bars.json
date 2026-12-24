@@ -44,7 +44,7 @@
         "value": 0.75
       },
       "name": "Salt",
-      "notes": "divided 0.5, 0.25"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -106,7 +106,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "For the crust, mix crushed graham cracker crumbs, melted butter, 2 Tbsp granulated sugar, and 1/2 tsp salt."
+      "text": "For the crust, mix the {{9.5 ounces}} crushed graham crackers, {{0.5 cups}} melted butter, {{2 tablespoons}} granulated sugar, and {{0.5 teaspoons}} of the salt."
     },
     {
       "id": 2,
@@ -114,15 +114,15 @@
     },
     {
       "id": 3,
-      "text": "In a small bowl, stir together 1/4 cup cold tap water and the gelatin. Let it sit to bloom."
+      "text": "In a small bowl, stir together the {{0.25 cups}} cold water and {{2 packets}} gelatin. Let it sit to bloom."
     },
     {
       "id": 4,
-      "text": "Use a blender to puree the cantaloupe, cream cheese, remaining sugar, and remaining salt until smooth."
+      "text": "Use a blender to puree the {{1.25 pounds}} cantaloupe, {{8 ounces}} cream cheese, remaining {{0.5 cups}} sugar, and remaining {{0.25 teaspoons}} salt until smooth."
     },
     {
       "id": 5,
-      "text": "Heat the cream in a small saucepan on the stovetop over medium heat until simmering at the edges or in a small bowl in the microwave until hot to the touch, 45 to 60 seconds on high."
+      "text": "Heat the {{0.5 cups}} cream in a small saucepan on the stovetop over medium heat until simmering at the edges or in a small bowl in the microwave until hot to the touch, 45 to 60 seconds on high."
     },
     {
       "id": 6,

@@ -66,11 +66,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a bowl, mix the yogurt and protein powder until combined."
+      "text": "In a bowl, mix the {{3 cups}} yogurt and {{3 scoops}} protein powder until combined."
     },
     {
       "id": 2,
-      "text": "Arrange the Dixie cups in a tray to hold them in place while you construct the layers. After every layer is added, tap the cups to level out the yogurt mixture."
+      "text": "Arrange the {{12}} Dixie cups in a tray to hold them in place while you construct the layers. After every layer is added, tap the cups to level out the yogurt mixture."
     },
     {
       "id": 3,
@@ -90,7 +90,7 @@
     },
     {
       "id": 7,
-      "text": "Insert wooden sticks."
+      "text": "Insert the {{12}} wooden sticks."
     },
     {
       "id": 8,

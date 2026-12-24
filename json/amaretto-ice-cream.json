@@ -58,11 +58,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a medium mixing bowl, use a hand mixer on low speed to combine the milk and granulated sugar until the sugar is dissolved."
+      "text": "In a medium mixing bowl, use a hand mixer on low speed to combine the {{1.5 cups}} milk and {{1.125 cups}} granulated sugar until the sugar is dissolved."
     },
     {
       "id": 2,
-      "text": "Stir in the heavy cream and vanilla."
+      "text": "Stir in the {{3 cups}} heavy cream and {{1.5 tablespoons}} vanilla."
     },
     {
       "id": 3,
@@ -74,7 +74,7 @@
     },
     {
       "id": 5,
-      "text": "When the mixture is about 2-3 minutes from finished, add the Amaretto (if you add it before the ice cream is mostly frozen it will hinder the freezing process)."
+      "text": "When the mixture is about 2-3 minutes from finished, add the {{4 tablespoons}} Amaretto (if you add it before the ice cream is mostly frozen it will hinder the freezing process)."
     },
     {
       "id": 6,

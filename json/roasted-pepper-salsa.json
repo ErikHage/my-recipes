@@ -102,11 +102,11 @@
     },
     {
       "id": 2,
-      "text": "Squeeze the tomato halves, reserving the juice and seeds."
+      "text": "Squeeze the halves of the {{6}} tomatoes, reserving the juice and seeds."
     },
     {
       "id": 3,
-      "text": "Set aside 2 of the tomatoes. Toss the remaining 4 tomatoes with the garlic, poblanos, bell pepper, and red onion in a large bowl with the tablespoon of oil. Spread in a shallow roasting pan or sheet pan with a lip."
+      "text": "Set aside {{2}} of the tomatoes. Toss the remaining {{4}} tomatoes with the {{4 cloves}} garlic, {{2}} poblanos, {{1 large bell peppers}}, and {{0.5 red onions}} in a large bowl with the {{1 tablespoons}} oil. Spread in a shallow roasting pan or sheet pan with a lip."
     },
     {
       "id": 4,
@@ -114,7 +114,7 @@
     },
     {
       "id": 5,
-      "text": "Move the roasted vegetables to the work bowl of a food processor and add the reserved tomatoes, lime juice, kosher salt, and chili powder."
+      "text": "Move the roasted vegetables to the work bowl of a food processor and add the reserved tomatoes, juice of {{1 limes}}, {{1 teaspoons}} kosher salt, and {{1 teaspoons}} chili powder."
     },
     {
       "id": 6,

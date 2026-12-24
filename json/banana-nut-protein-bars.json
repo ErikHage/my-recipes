@@ -106,11 +106,11 @@
     },
     {
       "id": 3,
-      "text": "Sprinkle a teaspoon of coconut flour into the pan, and tap to coat evenly."
+      "text": "Sprinkle {{1 teaspoons}} of coconut flour into the pan, and tap to coat evenly."
     },
     {
       "id": 4,
-      "text": "Using a food processor, blend remaining ingredients until they form a chunky paste."
+      "text": "Using a food processor, blend {{1 medium bananas}}, the {{0.5 cups}} rolled oats, {{0.25 cups}} almonds, {{0.25 cups}} walnuts, remaining {{2 tablespoons}} coconut flour, {{1 scoops}} whey protein, {{0.5 cups}} almond milk, and {{1 teaspoons}} chia seeds until they form a chunky paste."
     },
     {
       "id": 5,

@@ -82,7 +82,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Cut the sweet potatoes into 1 inch chunks."
+      "text": "Cut the {{2 pounds}} sweet potatoes into 1 inch chunks."
     },
     {
       "id": 2,
@@ -98,11 +98,11 @@
     },
     {
       "id": 5,
-      "text": "Add the butter, salt, pepper, maple syrup, and optional spices."
+      "text": "Add the {{3 tablespoons}} butter, {{0.5 teaspoons}} salt, {{0.5 teaspoons}} pepper, {{1 tablespoons}} maple syrup, and optional {{1 pinches}} cinnamon and {{1 pinches}} nutmeg."
     },
     {
       "id": 6,
-      "text": "Mash with a potato masher or hand mixer, splashing in the heavy cream gradually until smooth and creamy."
+      "text": "Mash with a potato masher or hand mixer, splashing in the {{0.25 cups}} heavy cream gradually until smooth and creamy."
     },
     {
       "id": 7,

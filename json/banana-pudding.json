@@ -28,7 +28,7 @@
         "value": 0.75
       },
       "name": "Sugar",
-      "notes": "separated 1/2 and 1/4"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -90,11 +90,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a saucepan, whisk together flour, salt, and 1/2 cup of sugar."
+      "text": "In a saucepan, whisk together the {{3 tablespoons}} flour, {{0.5 teaspoons}} salt, and {{0.5 cups}} of the sugar."
     },
     {
       "id": 2,
-      "text": "Stir in the eggs (minus the 3 separated whites) and the milk."
+      "text": "Stir in {{1 whole eggs}} and {{3 egg yolks}}, and the {{2 cups}} milk."
     },
     {
       "id": 3,
@@ -102,7 +102,7 @@
     },
     {
       "id": 4,
-      "text": "Remove from heat and stir in vanilla."
+      "text": "Remove from heat and stir in the {{0.5 teaspoons}} vanilla."
     },
     {
       "id": 5,
@@ -110,7 +110,7 @@
     },
     {
       "id": 6,
-      "text": "Cut the bananas into 1/8 inch thick slices."
+      "text": "Cut the {{4}} bananas into 1/8 inch thick slices."
     },
     {
       "id": 7,
@@ -118,7 +118,7 @@
     },
     {
       "id": 8,
-      "text": "Spread a thin layer of pudding, then place wafers flat over the pudding, followed by a layer of banana slices."
+      "text": "Spread a thin layer of pudding, then place some of the {{40}} wafers flat over the pudding, followed by a layer of banana slices."
     },
     {
       "id": 9,
@@ -126,7 +126,7 @@
     },
     {
       "id": 10,
-      "text": "In an electric mixer, add the egg whites and a pinch of salt."
+      "text": "In an electric mixer, add the {{3 egg whites}} and {{1 pinches}} salt."
     },
     {
       "id": 11,
@@ -134,7 +134,7 @@
     },
     {
       "id": 12,
-      "text": "Slowly add 1/4 cup of sugar while beating."
+      "text": "Slowly add the remaining {{0.25 cups}} sugar while beating."
     },
     {
       "id": 13,

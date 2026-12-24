@@ -58,19 +58,19 @@
   "steps": [
     {
       "id": 1,
-      "text": "Peel and dice potatoes, making sure all are about the same size."
+      "text": "Peel and dice the {{3.5 pounds}} potatoes, making sure all are about the same size."
     },
     {
       "id": 2,
-      "text": "Place potatoes in a large saucepan, cover with water, and add salt. Bring to a boil over medium-high heat, then reduce to maintain a rolling boil. Cook until potatoes fall apart when poked with a fork."
+      "text": "Place potatoes in a large saucepan, cover with water, and add the {{2 tablespoons}} salt. Bring to a boil over medium-high heat, then reduce to maintain a rolling boil. Cook until potatoes fall apart when poked with a fork."
     },
     {
       "id": 3,
-      "text": "Heat the half and half and the garlic in medium saucepan over medium heat until simmering. Remove from heat and set aside."
+      "text": "Heat the {{16 fluid ounces}} half and half and the {{6}} garlic cloves in medium saucepan over medium heat until simmering. Remove from heat and set aside."
     },
     {
       "id": 4,
-      "text": "Remove the potatoes from the heat and drain the water. Mash and add the garlic-cream mixture and parmesan, stir to combine. Let stand for 5 minutes so that the mixture thickens, then serve."
+      "text": "Remove the potatoes from the heat and drain the water. Mash and add the garlic-cream mixture and the {{6 ounces}} parmesan, stir to combine. Let stand for 5 minutes so that the mixture thickens, then serve."
     }
   ],
   "keywords": [

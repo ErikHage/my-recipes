@@ -90,7 +90,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Mix all but cornstarch and 1/4 cup cold water in a sauce pan and begin heating."
+      "text": "Mix the {{0.25 cups}} soy sauce, {{1 cups}} water, {{0.5 teaspoons}} ground ginger, {{0.25 teaspoons}} garlic powder, {{5 tablespoons}} brown sugar, {{1 tablespoons}} honey, and {{1 tablespoons}} rice wine in a sauce pan and begin heating."
     },
     {
       "id": 2,
@@ -98,7 +98,7 @@
     },
     {
       "id": 3,
-      "text": "Mix cornstarch and cold water in a cup and dissolve, then add to sauce pan, stirring until mixture thickens."
+      "text": "Mix the {{2 tablespoons}} cornstarch and {{0.25 cups}} cold water in a cup and dissolve, then add to sauce pan, stirring until mixture thickens."
     },
     {
       "id": 4,

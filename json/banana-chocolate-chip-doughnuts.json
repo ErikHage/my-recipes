@@ -110,19 +110,19 @@
     },
     {
       "id": 2,
-      "text": "Combine mashed bananas, sugar, and yogurt in an electric mixer."
+      "text": "Combine the {{1 cups}} mashed bananas, {{0.5 cups}} sugar, and {{0.5 cups}} yogurt in an electric mixer."
     },
     {
       "id": 3,
-      "text": "Add melted butter, eggs, and vanilla to mixer and combine."
+      "text": "Add the {{0.25 cups}} melted butter, {{2}} eggs, and {{1 teaspoons}} vanilla to mixer and combine."
     },
     {
       "id": 4,
-      "text": "Add flour, baking powder, baking soda, and salt to mixer, mix until just incorporated."
+      "text": "Add the {{2 cups}} flour, {{1 teaspoons}} baking powder, {{0.5 teaspoons}} baking soda, and {{0.25 teaspoons}} salt to mixer, mix until just incorporated."
     },
     {
       "id": 5,
-      "text": "Using a spatula, fold in chocolate chips."
+      "text": "Using a spatula, fold in the {{1 cups}} chocolate chips."
     },
     {
       "id": 6,

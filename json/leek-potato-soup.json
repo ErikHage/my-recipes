@@ -90,15 +90,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Chop leek into small pieces."
+      "text": "Chop the {{1 pounds}} leeks into small pieces."
     },
     {
       "id": 2,
-      "text": "Melt butter in a 6 quart pan over medium heat."
+      "text": "Melt the {{3 tablespoons}} butter in a 6 quart pan over medium heat."
     },
     {
       "id": 3,
-      "text": "Add leeks and salt, sweat for 5 minutes."
+      "text": "Add leeks and the {{0.25 teaspoons}} salt, sweat for 5 minutes."
     },
     {
       "id": 4,
@@ -106,7 +106,7 @@
     },
     {
       "id": 5,
-      "text": "Add the potatoes and vegetable broth, increase heat to medium-high and bring to a boil."
+      "text": "Add the {{14 ounces}} potatoes and {{1 quarts}} vegetable broth, increase heat to medium-high and bring to a boil."
     },
     {
       "id": 6,
@@ -118,11 +118,11 @@
     },
     {
       "id": 8,
-      "text": "Stir in heavy cream, buttermilk, and white pepper."
+      "text": "Stir in the {{1 cups}} heavy cream, {{1 cups}} buttermilk, and {{0.5 teaspoons}} white pepper."
     },
     {
       "id": 9,
-      "text": "Taste and adjust seasoning, sprinkle with chives to serve."
+      "text": "Taste and adjust seasoning, sprinkle with the {{1 tablespoons}} chives to serve."
     }
   ],
   "keywords": [

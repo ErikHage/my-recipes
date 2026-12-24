@@ -68,7 +68,7 @@
         "value": 0.25
       },
       "name": "Peanut Oil",
-      "notes": "divided 1/8, 1/8"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -138,7 +138,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Soak rice noodles in hot water until softened (30-45 min)."
+      "text": "Soak the {{6 ounces}} rice noodles in hot water until softened (30-45 min)."
     },
     {
       "id": 2,
@@ -146,15 +146,15 @@
     },
     {
       "id": 3,
-      "text": "In a mixing bowl, toss sesame oil, cornstarch, and chicken until coated."
+      "text": "In a mixing bowl, toss the {{1 tablespoons}} sesame oil, {{1 tablespoons}} cornstarch, and {{1 pounds}} chicken until coated."
     },
     {
       "id": 4,
-      "text": "In a small bowl, whisk together the fish sauce, lemon juice, and sugar, set aside."
+      "text": "In a small bowl, whisk together the {{0.25 cups}} fish sauce, {{0.25 cups}} lemon juice, and {{3 tablespoons}} sugar, set aside."
     },
     {
       "id": 5,
-      "text": "Preheat wok or large skillet and pour in half the peanut oil."
+      "text": "Preheat wok or large skillet and pour in {{0.125 cups}} of the peanut oil."
     },
     {
       "id": 6,
@@ -166,15 +166,15 @@
     },
     {
       "id": 8,
-      "text": "Reheat wok/skillet and pour in the remaining peanut oil."
+      "text": "Reheat wok/skillet and pour in the remaining {{0.125 cups}} peanut oil."
     },
     {
       "id": 9,
-      "text": "Add garlic and scallions, cook for about one minute."
+      "text": "Add the {{4 cloves}} garlic and {{0.25 cups}} scallions, cook for about one minute."
     },
     {
       "id": 10,
-      "text": "Slowly add the eggs, stirring constantly."
+      "text": "Slowly add the {{3}} eggs, stirring constantly."
     },
     {
       "id": 11,
@@ -186,7 +186,7 @@
     },
     {
       "id": 13,
-      "text": "Transfer to plates and top with bean sprouts, peanuts, lime wedges, and cilantro."
+      "text": "Transfer to plates and top with the {{1 cups}} bean sprouts, {{0.5 cups}} peanuts, wedges of {{1 limes}}, and {{0.25 cups}} cilantro."
     },
     {
       "id": 14,

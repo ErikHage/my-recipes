@@ -50,11 +50,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Whip cream until it holds soft peaks."
+      "text": "Whip the {{1 cups}} cream until it holds soft peaks."
     },
     {
       "id": 2,
-      "text": "Add vanilla, powdered sugar, and Amaretto."
+      "text": "Add the {{0.5 teaspoons}} vanilla, {{3 tablespoons}} powdered sugar, and {{3 tablespoons}} Amaretto."
     },
     {
       "id": 3,

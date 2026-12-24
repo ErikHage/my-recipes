@@ -52,7 +52,7 @@
         "kind": "cups",
         "value": 2
       },
-      "notes": "divided 1 and 1"
+      "notes": "divided"
     },
     {
       "name": "Egg",
@@ -68,7 +68,7 @@
         "kind": "teaspoons",
         "value": 2.5
       },
-      "notes": "divided 1.5 and 1"
+      "notes": "divided"
     },
     {
       "name": "Evaporated Milk",
@@ -118,27 +118,27 @@
     },
     {
       "id": 2,
-      "text": "Lightly grease a 9\"x13\" metal baking pan with nonstick spray and two Tablespoons of flour, shaking to coat the pan."
+      "text": "Lightly grease a 9\"x13\" metal baking pan with nonstick spray and the {{2 tablespoons}} flour, shaking to coat the pan."
     },
     {
       "id": 3,
-      "text": "Whisk together the cake flour, baking powder, and salt in a medium mixing bowl and set aside."
+      "text": "Whisk together the {{1.5 cups}} cake flour, {{1 teaspoons}} baking powder, and {{0.5 teaspoons}} salt in a medium mixing bowl and set aside."
     },
     {
       "id": 4,
-      "text": "In the bowl of a stand mixer fitted with the paddle attachment, cream the butter on medium speed until fluffy, approximately one minute."
+      "text": "In the bowl of a stand mixer fitted with the paddle attachment, cream the {{8 tablespoons}} butter on medium speed until fluffy, approximately one minute."
     },
     {
       "id": 5,
-      "text": "Decrease mixer speed to low and gradually add 1 cup of the sugar over one minute, scraping down the sides of the bowl as needed."
+      "text": "Decrease mixer speed to low and gradually add {{1 cups}} of the sugar over one minute, scraping down the sides of the bowl as needed."
     },
     {
       "id": 6,
-      "text": "Add the eggs one at a time and mix thoroughly to combine."
+      "text": "Add the {{5 large}} eggs one at a time and mix thoroughly to combine."
     },
     {
       "id": 7,
-      "text": "Add 1.5 teaspoons of the vanilla and mix to combine."
+      "text": "Add {{1.5 teaspoons}} of the vanilla and mix to combine."
     },
     {
       "id": 8,
@@ -162,7 +162,7 @@
     },
     {
       "id": 13,
-      "text": "Whisk together the evaporated milk, sweetened condensed milk, and half and half in a pour-friendly vessel."
+      "text": "Whisk together the {{12 fluid ounces}} evaporated milk, {{14 fluid ounces}} sweetened condensed milk, and {{1 cups}} half and half in a pour-friendly vessel."
     },
     {
       "id": 14,
@@ -170,7 +170,7 @@
     },
     {
       "id": 15,
-      "text": "Whisk the heavy cream, remaining 1 cup sugar, and 1 teaspoon vanilla in a stand mixer with whisk attachment on low speed until sugar is incorporated, about 2 minutes."
+      "text": "Whisk the {{2 cups}} heavy cream, remaining {{1 cups}} sugar, and remaining {{1 teaspoons}} vanilla in a stand mixer with whisk attachment on low speed until sugar is incorporated, about 2 minutes."
     },
     {
       "id": 16,

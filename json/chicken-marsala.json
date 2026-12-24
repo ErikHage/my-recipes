@@ -52,7 +52,7 @@
         "value": 4
       },
       "name": "Butter",
-      "notes": "divided 1, 1, 2"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -106,27 +106,27 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine flour and essence in bowl. Dredge chicken in flour mixture, shake off excess."
+      "text": "Combine the {{0.5 cups}} flour and {{1 tablespoons}} essence in bowl. Dredge the {{2 chicken breasts}} in flour mixture, shake off excess."
     },
     {
       "id": 2,
-      "text": "Heat oil in a large skillet over medium-high heat until very hot but not smoking."
+      "text": "Heat the {{1 tablespoons}} oil in a large skillet over medium-high heat until very hot but not smoking."
     },
     {
       "id": 3,
-      "text": "Add 1 Tbsp of the butter and cook chicken until golden on both sides, about 3 minutes per side. Set aside."
+      "text": "Add {{1 tablespoons}} of the butter and cook chicken until golden on both sides, about 3 minutes per side. Set aside."
     },
     {
       "id": 4,
-      "text": "Add 1 Tbsp of the butter to pan and add the mushrooms. Cook until mushrooms are golden brown and have given off their liquid, stirring frequently."
+      "text": "Add {{1 tablespoons}} of the butter to pan and add the {{3 cups}} mushrooms. Cook until mushrooms are golden brown and have given off their liquid, stirring frequently."
     },
     {
       "id": 5,
-      "text": "Add Marsala, bring to a boil, scrape to remove browned bits from bottom of pan."
+      "text": "Add the {{0.75 cups}} Marsala, bring to a boil, scrape to remove browned bits from bottom of pan."
     },
     {
       "id": 6,
-      "text": "When reduced by half, add chicken stock then cook for 3 minutes or until sauce is thickened slightly."
+      "text": "When reduced by half, add the {{1 cups}} chicken stock then cook for 3 minutes or until sauce is thickened slightly."
     },
     {
       "id": 7,
@@ -138,7 +138,7 @@
     },
     {
       "id": 9,
-      "text": "Swirl in remaining butter and add salt and pepper to taste. Garnish with chopped chives."
+      "text": "Swirl in the remaining {{2 tablespoons}} butter and add salt and pepper to taste. Garnish with chopped chives."
     }
   ],
   "keywords": [

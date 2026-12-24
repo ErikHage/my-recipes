@@ -98,15 +98,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Dissolve dry yeast and 1 teaspoon of the sugar with 3/4 cups of warm water. Set aside for 10 minutes or until frothy."
+      "text": "Dissolve the {{1 teaspoons}} dry yeast and {{1 teaspoons}} of the sugar with the {{0.75 cups}} warm water. Set aside for 10 minutes or until frothy."
     },
     {
       "id": 2,
-      "text": "Sift flour, salt, remaining sugar, and baking powder into a large, deep bowl."
+      "text": "Sift the {{2 cups}} flour, {{1 teaspoons}} salt, remaining {{1 teaspoons}} sugar, and {{0.125 teaspoons}} baking powder into a large, deep bowl."
     },
     {
       "id": 3,
-      "text": "Add yogurt and olive oil to yeast mixture, stirring to combine."
+      "text": "Add the {{3 tablespoons}} yogurt and {{2 tablespoons}} olive oil to yeast mixture, stirring to combine."
     },
     {
       "id": 4,

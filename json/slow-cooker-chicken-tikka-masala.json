@@ -138,15 +138,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Combine all the spices (except the ginger) in a small bowl. Add about 10 cranks of black pepper from a pepper mill."
+      "text": "Combine the {{1.5 tablespoons}} garam masala, {{0.5 teaspoons}} cumin, {{0.5 teaspoons}} turmeric, {{0.5 teaspoons}} smoked paprika, {{0.5 teaspoons}} salt, and {{0.25 teaspoons}} cayenne in a small bowl. Add about 10 cranks of black pepper from a pepper mill."
     },
     {
       "id": 2,
-      "text": "Sprinkle spice mixture over chicken, coating liberally."
+      "text": "Sprinkle spice mixture over the {{2 pounds}} chicken, coating liberally."
     },
     {
       "id": 3,
-      "text": "Heat cooking oil on a large skillet over medium-high heat."
+      "text": "Heat the {{1 tablespoons}} cooking oil on a large skillet over medium-high heat."
     },
     {
       "id": 4,
@@ -158,7 +158,7 @@
     },
     {
       "id": 6,
-      "text": "Add diced onion to skillet and continue to cook until soft and slightly brown on the edges, remove skillet from heat."
+      "text": "Add {{1 medium diced onions}} to skillet and continue to cook until soft and slightly brown on the edges, remove skillet from heat."
     },
     {
       "id": 7,
@@ -166,11 +166,11 @@
     },
     {
       "id": 8,
-      "text": "Add 0.25 cups water to the skillet to dissolve the brown bits. Pour into slow cooker."
+      "text": "Add the {{0.25 cups}} water to the skillet to dissolve the brown bits. Pour into slow cooker."
     },
     {
       "id": 9,
-      "text": "Add minced garlic, ginger, and tomato sauce to the slow cooker."
+      "text": "Add the {{3 cloves}} minced garlic, {{1 tablespoons}} ginger, and {{15 fluid ounces}} tomato sauce to the slow cooker."
     },
     {
       "id": 10,
@@ -178,7 +178,7 @@
     },
     {
       "id": 11,
-      "text": "When done, add heavy cream and stir to combine."
+      "text": "When done, add the {{0.33 cups}} heavy cream and stir to combine."
     }
   ],
   "keywords": [

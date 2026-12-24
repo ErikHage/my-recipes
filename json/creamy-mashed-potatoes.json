@@ -58,7 +58,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "Peel the potatoes and cut into uniform 1/2-inch pieces."
+      "text": "Peel the {{2 pounds}} potatoes and cut into uniform 1/2-inch pieces."
     },
     {
       "id": 2,
@@ -74,7 +74,7 @@
     },
     {
       "id": 5,
-      "text": "Put the cream, butter, salt, and pepper into the now-empty 4-quart saucepan and place back over the heat until the butter has melted."
+      "text": "Put the {{0.5 cups}} cream, {{8 tablespoons}} butter, {{1 teaspoons}} salt, and {{0.25 teaspoons}} pepper into the now-empty 4-quart saucepan and place back over the heat until the butter has melted."
     },
     {
       "id": 6,

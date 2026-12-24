@@ -50,7 +50,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a mixer with the whisk attachment, mix together butter and sugar."
+      "text": "In a mixer with the whisk attachment, mix together the {{1 cups}} butter and {{3 cups}} sugar."
     },
     {
       "id": 2,
@@ -58,11 +58,11 @@
     },
     {
       "id": 3,
-      "text": "Add vanilla and half the cream and continue to whisk on medium for 1 additional minute."
+      "text": "Add the {{1 teaspoons}} vanilla and {{1 tablespoons}} of the cream and continue to whisk on medium for 1 additional minute."
     },
     {
       "id": 4,
-      "text": "Add more cream as necessary if needed for spreading consistency."
+      "text": "Add up to {{1 tablespoons}} more cream as necessary if needed for spreading consistency."
     }
   ],
   "keywords": [

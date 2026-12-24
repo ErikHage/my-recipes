@@ -122,15 +122,15 @@
   "steps": [
     {
       "id": 1,
-      "text": "Place olive oil in pan over medium heat."
+      "text": "Place the {{2 tablespoons}} olive oil in pan over medium heat."
     },
     {
       "id": 2,
-      "text": "When hot, add veggies and sweat until onions are translucent (6-7 minutes)."
+      "text": "When hot, add the {{0.5 cups}} carrots, {{0.5 cups}} onions, and {{0.5 cups}} celery and sweat until onions are translucent (6-7 minutes)."
     },
     {
       "id": 3,
-      "text": "Add remaining ingredients, bring to a boil."
+      "text": "Add the {{1.25 cups}} lentils, {{2 quarts}} chicken broth, {{0.5 teaspoons}} coriander, {{0.5 teaspoons}} cumin, {{0.25 teaspoons}} parsley, {{0.25 teaspoons}} oregano, {{0.25 teaspoons}} basil, {{0.25 teaspoons}} cilantro, and {{2 teaspoons}} salt, bring to a boil."
     },
     {
       "id": 4,

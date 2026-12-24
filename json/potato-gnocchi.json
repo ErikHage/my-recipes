@@ -74,7 +74,7 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a medium saucepan, place the potatoes and cover with cold salted water by 1 inch."
+      "text": "In a medium saucepan, place the {{2.5 pounds}} potatoes and cover with cold salted water by 1 inch."
     },
     {
       "id": 2,
@@ -86,7 +86,7 @@
     },
     {
       "id": 4,
-      "text": "Transfer the potatoes to a large bowl and, using a rubber spatula, gently mix in the flour, yolks, salt, nutmeg, and pepper until just combined and a soft dough is formed."
+      "text": "Transfer the potatoes to a large bowl and, using a rubber spatula, gently mix in the {{1.25 cups}} flour, {{2 large}} yolks, {{0.5 teaspoons}} salt, {{1 pinches}} nutmeg, and pepper until just combined and a soft dough is formed."
     },
     {
       "id": 5,
@@ -94,7 +94,7 @@
     },
     {
       "id": 6,
-      "text": "On a well-floured work surface, turn out the potato dough, and divide into 6 equal parts."
+      "text": "On a work surface dusted with the remaining {{2 tablespoons}} flour, turn out the potato dough, and divide into 6 equal parts."
     },
     {
       "id": 7,

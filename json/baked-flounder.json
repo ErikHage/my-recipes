@@ -60,7 +60,7 @@
         "kind": "teaspoons",
         "value": 0.75
       },
-      "notes": "divided 1/2 and 1/4 (optional)"
+      "notes": "divided (optional)"
     },
     {
       "name": "Bread Crumbs",
@@ -106,19 +106,19 @@
     },
     {
       "id": 3,
-      "text": "Pat the flounder fillets dry with paper towels."
+      "text": "Pat the {{4}} flounder fillets dry with paper towels."
     },
     {
       "id": 4,
-      "text": "Brush both sides with olive oil, then season with salt, pepper, paprika, and dried parsley (if using)."
+      "text": "Brush both sides with the {{1 tablespoons}} olive oil, then season with the {{0.5 teaspoons}} salt, {{0.5 teaspoons}} pepper, {{0.5 teaspoons}} paprika, and {{0.5 teaspoons}} dried parsley (if using)."
     },
     {
       "id": 5,
-      "text": "In a small bowl, mix melted butter, minced garlic, lemon juice, and fresh parsley."
+      "text": "In a small bowl, mix the {{0.25 cups}} melted butter, {{3 cloves}} minced garlic, {{1 tablespoons}} lemon juice, and {{0.25 teaspoons}} fresh parsley."
     },
     {
       "id": 6,
-      "text": "Place the fillets in the baking dish. Pour the garlic butter sauce evenly over the fish. Sprinkle the top with the breadcrumbs and press down onto the fish."
+      "text": "Place the fillets in the baking dish. Pour the garlic butter sauce evenly over the fish. Sprinkle the top with the {{0.25 cups}} breadcrumbs and press down onto the fish."
     },
     {
       "id": 7,

@@ -66,11 +66,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "Beat together the egg yolks and sugar until light and thick."
+      "text": "Beat together the {{8}} egg yolks and {{1.125 cups}} sugar until light and thick."
     },
     {
       "id": 2,
-      "text": "Heat milk, heavy cream, vanilla pod, vanilla pulp, and salt in a heavy saucepan over medium heat."
+      "text": "Heat the {{3.75 cups}} milk, {{1.5 cups}} heavy cream, pod and pulp of {{1 vanilla beans}}, and {{1 pinches}} salt in a heavy saucepan over medium heat."
     },
     {
       "id": 3,
@@ -78,7 +78,7 @@
     },
     {
       "id": 4,
-      "text": "Take 1/2 a cup of the hot milk mixture and slowly whisk it into the egg mixture."
+      "text": "Take {{0.5 cups}} of the hot milk mixture and slowly whisk it into the egg mixture."
     },
     {
       "id": 5,

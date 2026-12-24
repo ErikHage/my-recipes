@@ -76,7 +76,7 @@
         "value": 4
       },
       "name": "Eggs",
-      "notes": "3 whole, 1 beaten"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -110,19 +110,19 @@
     },
     {
       "id": 2,
-      "text": "Heat cherries and amaretto over medium-low heat until cherries have softened, about 8 minutes."
+      "text": "Heat the {{1.75 cups}} cherries and {{0.5 cups}} amaretto over medium-low heat until cherries have softened, about 8 minutes."
     },
     {
       "id": 3,
-      "text": "Drain, reserving 2 Tbsp. of liquid (add more amaretto if less liquid)."
+      "text": "Drain, reserving {{2 tablespoons}} of liquid (add more amaretto if less liquid)."
     },
     {
       "id": 4,
-      "text": "Sift together flour, baking powder, and salt into a bowl."
+      "text": "Sift together the {{3 cups}} flour, {{2 teaspoons}} baking powder, and {{0.5 teaspoons}} salt into a bowl."
     },
     {
       "id": 5,
-      "text": "Put butter and granulated sugar in an electric mixer with paddle attachment."
+      "text": "Put the {{4 tablespoons}} butter and {{1 cups}} granulated sugar in an electric mixer with paddle attachment."
     },
     {
       "id": 6,
@@ -130,11 +130,11 @@
     },
     {
       "id": 7,
-      "text": "Mix in 3 whole eggs, one at a time, until incorporated."
+      "text": "Mix in {{3 whole eggs}}, one at a time, until incorporated."
     },
     {
       "id": 8,
-      "text": "Mix in reserved cherry liquid and the vanilla extract."
+      "text": "Mix in reserved cherry liquid and the {{2 teaspoons}} vanilla extract."
     },
     {
       "id": 9,
@@ -142,7 +142,7 @@
     },
     {
       "id": 10,
-      "text": "Stir in cherries and almonds by hand."
+      "text": "Stir in the cherries and the {{0.75 cups}} almonds by hand."
     },
     {
       "id": 11,
@@ -162,7 +162,7 @@
     },
     {
       "id": 15,
-      "text": "Brush logs with beaten egg, sprinkle with sanding sugar."
+      "text": "Brush logs with {{1 beaten eggs}}, sprinkle with the {{3 tablespoons}} sanding sugar."
     },
     {
       "id": 16,

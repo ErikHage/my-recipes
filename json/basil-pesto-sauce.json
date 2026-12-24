@@ -82,11 +82,11 @@
   "steps": [
     {
       "id": 1,
-      "text": "In a food processor, combine the basil, pine nuts, Parmesan, garlic, and salt and puree."
+      "text": "In a food processor, combine the {{2 cups}} basil, {{2 tablespoons}} pine nuts, {{2 tablespoons}} Parmesan, {{0.25 teaspoons}} garlic, and {{0.5 teaspoons}} salt and puree."
     },
     {
       "id": 2,
-      "text": "While the motor is running, drizzle in the oil until incorporated."
+      "text": "While the motor is running, drizzle in the {{0.25 cups}} oil until incorporated."
     },
     {
       "id": 3,
@@ -98,7 +98,7 @@
     },
     {
       "id": 5,
-      "text": "To make a cream sauce, heat up the heavy cream in a saucepan over medium-high heat until just hot."
+      "text": "To make a cream sauce, heat up the {{0.5 cups}} heavy cream in a saucepan over medium-high heat until just hot."
     },
     {
       "id": 6,

@@ -68,7 +68,7 @@
         "value": 1.5
       },
       "name": "Vanilla Extract",
-      "notes": "divided, 1 and 0.5"
+      "notes": "divided"
     },
     {
       "quantity": {
@@ -146,15 +146,15 @@
     },
     {
       "id": 3,
-      "text": "In a mixing bowl, beat bananas, brown sugar, and granulated sugar until smooth."
+      "text": "In a mixing bowl, beat the {{3}} bananas, {{0.5 cups}} brown sugar, and {{0.5 cups}} granulated sugar until smooth."
     },
     {
       "id": 4,
-      "text": "Add the vegetable oil, eggs, sour cream, and 1 teaspoon vanilla extract and beat well."
+      "text": "Add the {{0.5 cups}} vegetable oil, {{2 large}} eggs, {{0.5 cups}} sour cream, and {{1 teaspoons}} vanilla extract and beat well."
     },
     {
       "id": 5,
-      "text": "In another bowl, combine the flour, baking powder, salt, and cinnamon."
+      "text": "In another bowl, combine the {{2 cups}} flour, {{2 teaspoons}} baking powder, {{0.5 teaspoons}} salt, and {{0.5 teaspoons}} cinnamon."
     },
     {
       "id": 6,
@@ -162,7 +162,7 @@
     },
     {
       "id": 7,
-      "text": "Fold walnuts into the batter."
+      "text": "Fold the {{0.5 cups}} walnuts into the batter."
     },
     {
       "id": 8,
@@ -178,11 +178,11 @@
     },
     {
       "id": 11,
-      "text": "Combine butter, cream cheese, and 0.5 teaspoon vanilla in a bowl and mix until smooth."
+      "text": "Combine the {{6 tablespoons}} butter, {{6 ounces}} cream cheese, and {{0.5 teaspoons}} vanilla in a bowl and mix until smooth."
     },
     {
       "id": 12,
-      "text": "Add icing sugar and beat only until smooth (do not over beat)."
+      "text": "Add the {{2.5 cups}} icing sugar and beat only until smooth (do not over beat)."
     },
     {
       "id": 13,
