@@ -19,4 +19,6 @@ If only an ingredient is reported, and no step needs to change, commit with `git
 
 The check cannot tell which step an ingredient belongs to. When any step changed, it passes.
 
+GitHub Actions runs the check too, on every push to `master` and every pull request (`.github/workflows/check-recipes.yml`). It checks every recipe, and fails for a bad `recipeId` or marker. It only reports an ingredient that changed when no step did, and does not fail for it.
+
 To test the check itself, run `node --test`.

@@ -1,0 +1,46 @@
+name: Check recipes
+
+# Runs the pre-commit check (.githooks/pre-commit) on every push to master and
+# every pull request, for commits made without it.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Test the check itself
+        run: node --test
+
+      # The check reads what is staged. On a branch with no commits yet, that is
+      # every recipe, each one new
+      - name: Check every recipe
+        run: |
+          git checkout --quiet --orphan every-recipe
+          node scripts/check-staged-recipes.js
+
+      # Stages everything since the last push, to compare it with that. This
+      # never fails the run: the rule has exceptions, which are committed with
+      # --no-verify, and every other rule has passed by now
+      - name: Report ingredients that changed when no step did
+        continue-on-error: true
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          git reset --quiet --soft "$BASE"
+          node scripts/check-staged-recipes.js
